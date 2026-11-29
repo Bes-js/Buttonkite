@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1
+
+Documentation and data fixes.
+
+- Corrected benchmark text: Bobbin was this project's former name, not a separate skill.
+- Translated all documentation (`docs/`) to English.
+- Fixed Next.js, React, Vue, Nuxt, and CSS claims in the stack and React data after checking them against the official documentation. For example, `priority` on `next/image` is replaced by `preload` for Next.js 16 and later.
+- Reassigned 21 reasoning rules whose palette or style did not fit the product.
+- Added `LICENSE` (MIT), `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, and issue and pull request templates.
+
 ## 1.0.0
 
 First public release.

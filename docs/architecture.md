@@ -1,29 +1,29 @@
-# Mimari ve geliştirme
+# Architecture and development
 
-`skills/buttonkite/` portable skill’in tek kaynak dizinidir. `SKILL.md` görev başına ilk okunacak rehberi gösterir. CSS taşmasında CSS yerleşimi, tek HTML dosyasında statik teslimin ilgili bölümü, denetimde arayüz denetimi ve React performansında React performans rehberi ilk başvurudur. Ek bir rehber, mevcut kaynak belirli bir kararı karşılamadığında açılır. İş akışlarının tamamı kapsamlı işler için `workflows.md` içinde bulunur.
+`skills/buttonkite/` is the single source directory of the portable skill. `SKILL.md` points to the guide to read first for each task. For a CSS overflow it is CSS layout, for a single HTML file the relevant section of static delivery, for an audit the interface audit, and for React performance the React performance guide. A further guide is opened only when the current source does not settle a specific decision. The full set of workflows lives in `workflows.md` for broad tasks.
 
-3.1.0’da referans sayısı 12’den 16’ya çıkarken ana dosya 4.750 bayttan 3.222 bayta indi. Ölçüm Git’teki önceki dosya ile yeni `SKILL.md`’nin UTF-8 boyutunu karşılaştırıyor. Ajanın okuduğu toplam bağlam görevin açtığı bölümlere bağlı.
+In 3.1.0 the number of references grew from 12 to 16 while the main file shrank from 4,750 bytes to 3,222 bytes. The measurement compares the UTF-8 size of the previous file in Git with the new `SKILL.md`. The total context an agent reads depends on the sections the task opens.
 
-| Dizin | Sorumluluk |
+| Directory | Responsibility |
 | --- | --- |
-| `skills/buttonkite/` | Ortak giriş dosyası, on yedi teknik referans, kontrast aracı ve Codex skill arayüzü bilgileri |
-| `skills/buttonkite/data/` | Diskte duran aranabilir veri: stil, kural, palet, font, UX, stack, React, grafik, hareket ve ikon (`.psv`, `|` ile ayrılmış) |
-| `skills/buttonkite/scripts/` | `search.mjs` (BM25 arama), `lint-html.mjs` (statik denetim), `check-page.mjs` (Playwright ile tarayıcı kanıtı), `contrast.mjs` |
-| `.blocks/` | Tasarım, geliştirme, iyileştirme, inceleme ve performans iş akışlarının kaynak tanımları |
-| `agents/` | Claude Code ve Cursor için UI/UX, state ve performans inceleyicileri |
-| `.codex/agents/` | Ortak agent profillerinden üretilen Codex TOML dosyaları |
-| `commands/` | İş akışı tanımlarından üretilen Claude Code ve Cursor komutları |
-| `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/` | Platforma özel plugin manifestleri |
-| `.agents/plugins/` | Codex için yerel plugin kataloğu |
-| `engine/` | Komut ve profil üretimi, tutarlılık kontrolü ve deterministik paketleme |
-| `bin/` | Paketteki portable skill’i seçilen agent dizinine kuran ve güncelleyen CLI |
-| `benchmarks/` | Streaming state sözleşme testi, arayüz denetimi, React performans incelemesi, tasarım senaryoları ve tekrarlı koşuları puanlayan `eval/` |
-| `deploy/`, `dist/` | Yerel paketleme girişi ve sürümlü portable, plugin, Codex profil çıktıları |
-| `.github/workflows/` | Yapı doğrulaması ve paket testleri için CI |
+| `skills/buttonkite/` | Shared entry file, seventeen technical references, the contrast tool, and Codex skill interface data |
+| `skills/buttonkite/data/` | Searchable data kept on disk: styles, rules, palettes, fonts, UX, stacks, React, charts, motion, and icons (`.psv`, separated by `\|`) |
+| `skills/buttonkite/scripts/` | `search.mjs` (BM25 search), `lint-html.mjs` (static checks), `check-page.mjs` (browser evidence through Playwright), `contrast.mjs` |
+| `.blocks/` | Source definitions of the design, build, refine, review, and performance workflows |
+| `agents/` | UI/UX, state, and performance reviewers for Claude Code and Cursor |
+| `.codex/agents/` | Codex TOML files generated from the shared agent profiles |
+| `commands/` | Claude Code and Cursor commands generated from the workflow definitions |
+| `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/` | Per-platform plugin manifests |
+| `.agents/plugins/` | Local plugin catalog for Codex |
+| `engine/` | Command and profile generation, consistency check, and deterministic packaging |
+| `bin/` | The CLI that installs and updates the portable skill in the chosen agent directory |
+| `benchmarks/` | Streaming-state contract test, interface audit, React performance review, design scenarios, and `eval/`, which scores repeated runs |
+| `deploy/`, `dist/` | Local packaging entry point and versioned portable, plugin, and Codex profile output |
+| `.github/workflows/` | CI for build validation and package tests |
 
-## Değişiklik yapma
+## Making changes
 
-Node.js 20 veya üzeri build ve benchmark çalıştırmak için yeterli. İş akışını `.blocks/workflows.json`, agent uzmanlığını `agents/`, frontend kurallarını `skills/buttonkite/` altında düzenle. Ardından kaynak ile çıktının eşleştiğini doğrula.
+Node.js 20 or newer is enough to build and run benchmarks. Edit the workflows in `.blocks/workflows.json`, agent expertise in `agents/`, and frontend rules under `skills/buttonkite/`. Then verify that source and output match.
 
 ```sh
 npm run generate
@@ -32,8 +32,8 @@ npm test
 npm run build
 ```
 
-`npm run plan -- performance` ilgili iş akışını ve başlangıç referanslarını gösterir. `npm run build` `dist/` altında sürüm ve içerik özetiyle adlandırılan bir klasör üretir. Aynı girdiler aynı paket yolunu verir. `release.json` her dosyanın SHA-256 özetini içerir. Sürüm değiştiğinde `package.json` ve üç plugin manifestindeki sürümleri birlikte güncelle.
+`npm run plan -- performance` shows the workflow and its starting references. `npm run build` produces a folder under `dist/` named with the version and a content digest. The same inputs give the same package path. `release.json` holds the SHA-256 digest of every file. When the version changes, update `package.json` and the versions in all three plugin manifests together.
 
-`npm pack --pack-destination ./dist` CLI’ı ve ortak skill’i tek `.tgz` dosyasında paketler. CLI her yönetilen kurulumda dosya özetini kaydeder. Güncelleme önce mevcut kopyayı doğrular ve paket içeriğini geçici bir dizinde hazırlar. [Kurulum](install.md)
+`npm pack --pack-destination ./dist` bundles the CLI and the shared skill into a single `.tgz` file. The CLI records a file digest for every managed installation. An update first verifies the current copy and stages the package contents in a temporary directory. [Installation](install.md)
 
-Mimari karşılaştırma için [Caveman reposu](https://github.com/JuliusBrussee/caveman) ve [Caveman ürün katmanları](https://docs.caveman.so/caveman/product-model).
+For architecture comparison see the [Caveman repository](https://github.com/JuliusBrussee/caveman) and the [Caveman product layers](https://docs.caveman.so/caveman/product-model).
