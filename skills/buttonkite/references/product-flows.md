@@ -22,3 +22,9 @@
 
 - Initialize a draft for the selected entity and retain it after save failure. Decide how a refresh updates a clean draft and how a dirty draft handles conflicts. Decide whether input can change during a pending save and indicate useful progress.
 - Reconcile persisted data after success. Keep form feedback, focus changes, and editor dismissal scoped to the edit session that initiated the save. A successful save from a previous session may update remote data without closing the current editor.
+
+## Offline work and drafts
+
+- Preserve the last confirmed data with its age and the current connectivity state. Key persisted snapshots and drafts to the relevant account and record. Define what the empty state says before the first successful load and keep refresh from silently replacing the record the user is editing.
+- Separate the draft from a durable offline mutation. If the requirement is continued composing, keep and visibly identify a local draft until it can be submitted. If offline submit is supported, store a retryable operation with its stable identity, payload, and original record revision. Show queued and confirmed states separately.
+- On reconnect, reconcile pending work for the same account and record. Make duplicate attempts safe with the server’s supported operation identity. If the record changed or no longer exists, retain the user’s draft, show what changed, and offer a review or recovery path. Keep local drafts available through navigation and reload where the product promises that behavior.

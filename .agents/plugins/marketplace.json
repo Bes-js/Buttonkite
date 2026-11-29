@@ -1,9 +1,9 @@
 {
-  "name": "bobbin-local",
-  "interface": { "displayName": "Bobbin Local" },
+  "name": "buttonkite-local",
+  "interface": { "displayName": "Buttonkite Local" },
   "plugins": [
     {
-      "name": "bobbin",
+      "name": "buttonkite",
       "source": { "source": "local", "path": "./" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"

@@ -13,6 +13,7 @@ For a new system, start around 120–180 ms for control feedback and 180–280 m
 - Prefer targeted `transform` and `opacity` transitions when equivalent. Check paint-heavy filters, growing layers, and layout-affecting animations in a trace when they affect responsiveness. Keep layout reads and writes ordered in custom frame loops and release any temporary compositor hints.
 - Handle reversals and rapid input. A rapidly toggled drawer should move toward the latest state. A cancelled gesture should settle to a valid position. Ensure unmount, interrupted transitions, and listeners all clean up. Keep hidden or exiting interactive content out of the focus order once it stops being operable.
 - Implement `prefers-reduced-motion` in CSS and respect it in JavaScript-driven motion. Preserve state, focus, and feedback. Use an immediate update or restrained fade when movement conveys no essential information. Provide accessible alternatives for gesture-only or motion-triggered actions.
+- Choose the transition origin from the interaction: a popover tracks its trigger, while a view transition preserves the recognizable region that stays in context. Let repeated actions interrupt or retarget movement from its current position. Avoid a sequence of ornamental transitions delaying a repeated task.
 
 ## Check behavior at actual speed
 

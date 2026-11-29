@@ -1,6 +1,6 @@
 {
-  "name": "bobbin",
-  "version": "2.0.0",
+  "name": "buttonkite",
+  "version": "3.0.0",
   "description": "Frontend design, implementation, state architecture, accessibility, motion, and performance.",
   "author": { "name": "Luppux Studio" }
 }

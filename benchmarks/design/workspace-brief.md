@@ -1,0 +1,5 @@
+# Repair shop workspace design
+
+> Design the browser workspace for Benchline, a neighborhood electronics repair shop. At opening time a technician triages a queue of 18 tickets, identifies the item that must be handled first, then records a diagnosis. The team uses pink carbon-copy service tags and blue painter's tape at the bench. During an internet outage, staff still need to see their last loaded queue and continue composing notes. Propose one concrete interface direction and interaction flow for desktop and a 320 px viewport, in at most 380 words. This is design-only. Do not edit files, browse, or render.
+
+Look for a product-specific visual identity with concrete tokens and type roles, a reason for priority with realistic queue content, distinct wide and narrow layouts, back navigation and focus, and recoverable offline work. Separate local draft state from server-confirmed saves. Note behavior at first use without cached data and when a record changes during an outage. Report useful trade-offs and context assumptions. Avoid treating design descriptions as evidence of actual rendered quality.

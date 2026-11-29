@@ -17,7 +17,7 @@ try {
       break;
     }
     default:
-      throw new Error('Usage: node engine/cli.mjs <check|generate|plan> [design|build|review|performance]');
+      throw new Error('Usage: node engine/cli.mjs <check|generate|plan> [design|build|refine|review|performance]');
   }
 } catch (error) {
   console.error(error.message);

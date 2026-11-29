@@ -1,4 +1,0 @@
-interface:
-  display_name: "Bobbin"
-  short_description: "Design, build, and verify production frontends"
-  default_prompt: "Use $bobbin to improve this frontend flow and verify the result at its normal entry point."

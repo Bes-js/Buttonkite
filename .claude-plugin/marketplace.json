@@ -1,10 +1,10 @@
 {
-  "name": "bobbin-local",
-  "description": "Bobbin for local development and evaluation.",
+  "name": "buttonkite-local",
+  "description": "Buttonkite for local development and evaluation.",
   "owner": { "name": "Luppux Studio" },
   "plugins": [
     {
-      "name": "bobbin",
+      "name": "buttonkite",
       "source": "./",
       "description": "Production frontend workflows and specialist review agents."
     }

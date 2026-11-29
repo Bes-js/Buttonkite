@@ -10,7 +10,7 @@ Design an interface or flow with a product-specific visual direction.
 2. Define the first view, reading order, primary action, product-specific visual direction, layout at narrow and wide widths, and states that materially change the flow.
 3. Deliver the requested design artifact with component and interaction details. Where a mockup is requested and tooling is available, inspect the rendered result and refine it.
 
-Start with [UI and design systems](ui-and-design-systems.md) and [Accessibility](accessibility.md).
+Start with [Visual direction](visual-direction.md) and [UI and design systems](ui-and-design-systems.md).
 
 ## Build
 
@@ -22,6 +22,16 @@ Implement or refactor a frontend feature through its actual entry point.
 
 Start with [Component architecture](component-architecture.md), [State and data](state-and-data.md), and [Verification](verification.md).
 
+## Refine
+
+Improve the visual hierarchy, responsiveness, and interaction finish of an existing interface.
+
+1. Capture the affected screen, content and viewport. Identify the primary task, the existing visual language, and the most visible friction.
+2. Improve the smallest set of hierarchy, spacing, type, copy, or interaction decisions that addresses the friction. Preserve the actual flow, state, and semantics.
+3. Compare at matched viewport sizes and states. Check narrow layout, keyboard interaction, and reduced motion when affected.
+
+Start with [Visual direction](visual-direction.md), [Interface audit](interface-audit.md), and [Verification](verification.md).
+
 ## Review
 
 Review a frontend change for correctness, UX, accessibility, and regressions.
@@ -30,7 +40,7 @@ Review a frontend change for correctness, UX, accessibility, and regressions.
 2. Report observed issues in priority order with affected users or conditions, code or browser evidence, and a concrete correction.
 3. Keep the review read-only unless implementation was requested. State the scope of verification and which paths remain unverified.
 
-Start with [Verification](verification.md) and [Accessibility](accessibility.md).
+Start with [Interface audit](interface-audit.md) and [Accessibility](accessibility.md).
 
 ## Performance
 

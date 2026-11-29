@@ -1,10 +1,10 @@
 {
-  "name": "bobbin",
-  "version": "2.0.0",
+  "name": "buttonkite",
+  "version": "3.0.0",
   "description": "Production frontend design, implementation, review, and browser performance.",
   "skills": "./skills/",
   "interface": {
-    "displayName": "Bobbin",
+    "displayName": "Buttonkite",
     "shortDescription": "Design, build, review, and profile frontend interfaces"
   }
 }

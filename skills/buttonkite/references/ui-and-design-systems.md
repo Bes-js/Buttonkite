@@ -1,17 +1,5 @@
 # UI and design systems
 
-## Give the interface a visual identity
-
-For a new surface or redesign, identify a concrete reference from the product’s subject, materials, audience, or brand. Translate it into decisions about composition, typography, imagery, and how surfaces feel. Pick one visual idea that carries from the initial view to inner screens. Use supplied brand assets and copy where available. Match the existing product when adding a feature.
-
-| Product surface | Decide early |
-| --- | --- |
-| Landing page or storefront | What the visitor sees first, how it proves the offer, which real asset delivers that information, and where the first useful action appears |
-| Dashboard or desktop workspace | What users need to scan on every visit, how density changes by surface, and what information should stay visible during work |
-| Mobile service or checkout | What information determines the next tap, how the layout reads with one hand, and how it recovers without losing a draft |
-
-Choose a real focal point and a type hierarchy with visibly distinct roles. Card borders, chips, gradients, and shadows should clarify hierarchy, interaction, or grouping. Inspect the result in grayscale for hierarchy, at a small width for reading order, and with realistic data for density. Remove any text whose role is already fulfilled by another element.
-
 ## Define the visual hierarchy
 
 - Start with what the user came to do. Give the main content and action clear prominence through type, spacing, position, and contrast. Place related information and controls together. Use headings, labels, and help text when they guide comprehension or action.
@@ -24,6 +12,7 @@ Choose a real focal point and a type hierarchy with visibly distinct roles. Card
 - Choose radius by shape and purpose. Define control, surface, and overlay radii once they represent consistent roles. Use a pill or circle for chips, toggles, and avatars when the content and geometry call for it. Preserve consistent spacing around nested corners and inspect the result at actual rendered sizes.
 - For supported themes, override semantic tokens at the theme boundary and verify foreground/background pairs, dividers, focus, and interaction states in each theme. Pair color cues with text, an icon, or a shape when they carry meaning.
 - Reuse established scales and variants before adding values. Keep local exceptions for deliberate composition or optical alignment. Add a token when a design decision needs consistent reuse or theme control.
+- For a new system, prove the token roles in a representative control, dense content row, and feedback state before propagating them. Check the foreground against each actual surface it can occupy. Theme-specific values may need separate roles when the same semantic color cannot serve both text and backgrounds.
 
 For a new settings screen, map a button and text field to `radius-control`, a grouped preference panel to `radius-surface`, and a modal to `radius-overlay`. Assign `space-field` to the gap between a label and input, `space-group` to related rows, and `space-section` between separate tasks. Use the rendered hierarchy to tune the values, then compare other surfaces using the same roles before changing a shared token.
 
@@ -32,6 +21,7 @@ Choose visual tokens alongside component states. A destructive button needs a re
 ## Make the layout adapt to content
 
 - Let the content determine where a layout needs to reflow. At smaller widths, keep the primary action clear and convert secondary columns or navigation into an appropriate interaction with a clear way back. Preserve reading order and keyboard order through reflow.
+- Choose what changes at a breakpoint: wrap, stack, collapse to a disclosure, or move to a dedicated view. For split list/detail flows, keep the selected item addressable and restore queue scroll and focus on back navigation. Use a container-based adaptation when a shared component can appear in different-width regions at the same viewport size.
 - Use the containing layout to size reusable components. Allow flex and grid children to shrink and wrap. Use `min-inline-size: 0` where intrinsic content pushes tracks wider than intended. Wrap names and prose. Constrain table, code, or timeline overflow to the region that needs it and make that region operable.
 - Account for scroll ownership, sticky controls, zoom, and the viewport keyboard. Apply safe-area insets to edge-aligned surfaces when the target viewport requires them, including bottom bars and drawers. Check inset values with actual device or emulator support when available.
 - Reserve space for media, async content, and overlays. Inspect realistic short and tall viewports. Confirm that fixed elements leave the focused field and primary action reachable.

@@ -6,6 +6,13 @@
 - Prefer the existing primitive or design-system component. Extend it through the established variant or composition mechanism when the requirement applies broadly. Keep feature-specific markup and logic in the feature. Extract after a stable responsibility emerges, such as repeated behavior, an independent lifecycle, or a testable interaction contract.
 - Make public inputs describe caller intent. Prefer `variant="destructive"` or a discriminated mode to combinations of flags that can conflict. Expose domain events or native events consistently with the project. Expose slots or children for caller-controlled content. Keep data fetching, authorization, and feature-specific copy out of general primitives.
 
+| When callers need | Use |
+| --- | --- |
+| A stable semantic choice such as primary, secondary, or destructive | A typed variant with meaningful defaults |
+| A choice that changes content order or adds independently reusable regions | A slot or a named composition exported from the primitive |
+| Coordination between independently placed parts of one interaction | State owned by their nearest feature or compound root with a narrow shared context |
+| Different focus, hydration, or permissions | Separate feature compositions on shared primitives, with explicit ownership at each boundary |
+
 ## Define behavior at the boundary
 
 - Pick one owner for each controllable value. Offer controlled and uncontrolled forms only when callers need both. Document the controlled value and change event, the initial default, and who owns resets. Avoid switching ownership during the lifetime of an instance. Preserve intentional state across rerenders and reset it when the entity or workflow identity changes.
