@@ -1,0 +1,151 @@
+id|name|mood|keywords|bg|fg|muted|primary|on_primary|accent|border|dbg|dfg|dprimary|don_primary
+slate-blue|Slate Blue|trustworthy, modern|saas, b2b, productivity, neutral, blue, software|#F8FAFC|#0F172A|#475569|#2563EB|#FFFFFF|#F59E0B|#CBD5E1|#0B1220|#E2E8F0|#60A5FA|#0B1220
+ink-indigo|Ink Indigo|focused, technical|developer, tools, indigo, api, docs, engineering|#FAFAFF|#14142B|#4B4B6B|#4F46E5|#FFFFFF|#14B8A6|#D9D9EC|#0E0E1F|#E8E8F6|#818CF8|#0E0E1F
+fintech-navy|Fintech Navy|secure, stable|finance, bank, insurance, trust, navy, compliance|#F7F9FC|#0A1F44|#475A7A|#0B5FFF|#FFFFFF|#00A878|#CBD5E6|#06142E|#E6ECF7|#5B9BFF|#06142E
+growth-green|Growth Green|fresh, positive|sustainability, finance growth, eco, health, green, savings|#F6FBF7|#0F2A1D|#456356|#15803D|#FFFFFF|#F59E0B|#C9E3D1|#08170F|#E3F2E8|#4ADE80|#08170F
+calm-teal|Calm Teal|clinical, calm|healthcare, clinic, wellness, therapy, teal, patient|#F4FBFB|#0B2E33|#3F5F64|#0F766E|#FFFFFF|#E76F51|#C5E3E3|#07201F|#DFF3F2|#2DD4BF|#07201F
+warm-terracotta|Warm Terracotta|warm, human|food, lifestyle, craft, hospitality, earthy, terracotta|#FFF8F3|#2B1710|#6B4A3D|#B4442A|#FFFFFF|#2F6F5E|#EBD3C6|#1C0F0A|#F7E6DC|#F08A6B|#1C0F0A
+royal-violet|Royal Violet|creative, premium|creative, ai, premium, violet, music, design tools|#FBF9FF|#1E1033|#5B4A78|#6D28D9|#FFFFFF|#F472B6|#E2D8F2|#140A24|#EDE4FB|#A78BFA|#140A24
+graphite-mono|Graphite Mono|neutral, serious|minimal, editorial, monochrome, studio, portfolio, black white|#FFFFFF|#111111|#595959|#111111|#FFFFFF|#E11D48|#D4D4D4|#0A0A0A|#EDEDED|#FAFAFA|#0A0A0A
+oled-night|OLED Night|cinematic, focused|dark, media, trading, oled, night, streaming|#FFFFFF|#0A0A0A|#525252|#2563EB|#FFFFFF|#22D3EE|#E5E5E5|#000000|#E6E6E6|#3B82F6|#000000
+cream-sage|Cream and Sage|soft, natural|wellness, soft, spa, skincare, journaling, calm, sage|#FBF8F1|#25301F|#5A6652|#4D6B3C|#FFFFFF|#C4704B|#DCD6C3|#151B12|#ECEAD9|#9BC183|#151B12
+sunset-coral|Sunset Coral|energetic, friendly|consumer, social, apps, coral, lifestyle, community|#FFF9F7|#2A1215|#6E474B|#D63A3A|#FFFFFF|#7C3AED|#F0D3D0|#1C0B0D|#F8E3E1|#FF7B7B|#1C0B0D
+ocean-cyan|Ocean Cyan|clear, aquatic|travel, marine, water, utilities, cyan, weather|#F3FAFD|#06303F|#40606E|#0369A1|#FFFFFF|#F97316|#C4E0EC|#04202B|#DDF1F9|#38BDF8|#04202B
+neon-cyber|Neon Cyber|electric, nocturnal|cyberpunk, gaming, neon, nightlife, sci-fi, crypto|#F5F5FF|#0D0B1F|#4A4670|#C026D3|#FFFFFF|#06B6D4|#D8D4F0|#07060F|#E9E7FF|#F0ABFC|#07060F
+terminal-green|Terminal Green|hacker, utilitarian|terminal, cli, devops, infra, matrix, green, monospace|#F4FBF4|#0C1F0C|#456045|#15803D|#FFFFFF|#CA8A04|#C6DEC6|#050B05|#C8F5C8|#4ADE80|#050B05
+paper-ink|Paper and Ink|warm, literary|reading, writing, books, publishing, notes, sepia, journalism|#FAF6EE|#1F1A14|#5E5547|#8C2F1B|#FFFFFF|#1F4E79|#E0D6C2|#17130E|#EBE3D3|#E08A74|#17130E
+swiss-red|Swiss Red|bold, graphic|poster, swiss, events, bold, red, black white, campaign|#FFFFFF|#0A0A0A|#525252|#D4001A|#FFFFFF|#0A0A0A|#D4D4D4|#0A0A0A|#F5F5F5|#FF4D5E|#0A0A0A
+sunny-yellow|Sunny Yellow|optimistic, loud|kids, playful, yellow, brand, snack, neo-brutalism, creator|#FFFBEA|#1A1500|#5C5220|#FACC15|#1A1500|#EC4899|#E8DC9C|#14110A|#F6EFC8|#FDE047|#14110A
+pastel-candy|Pastel Candy|cute, light|pastel, kids, stationery, habit, cute, playful, candy|#FFF8FC|#2B1B3D|#6B5A80|#7C3AED|#FFFFFF|#FB7185|#EBD9F3|#1B1029|#F3E6FA|#C4B5FD|#1B1029
+earth-moss|Earth Moss|grounded, rugged|outdoor, adventure, camping, nature, moss, earthy, gear|#F7F6F0|#1E261A|#566050|#3F6B2A|#FFFFFF|#D97706|#D7D9C7|#12170F|#E6E9D9|#8FD16B|#12170F
+luxe-gold|Luxe Black Gold|premium, formal|luxury, jewelry, hotel, art deco, black gold, premium, watches|#FAF7F0|#16120A|#5F5645|#16120A|#E8C872|#B8892B|#E3DAC3|#0C0A06|#F1EBDD|#E8C872|#0C0A06
+rose-blush|Rose Blush|soft, feminine|beauty, skincare, fashion, wedding, blush, rose, spa|#FFF7F8|#32141F|#74505B|#BE185D|#FFFFFF|#0F766E|#F0D5DB|#1E0B12|#F8E3E8|#F472B6|#1E0B12
+mint-fresh|Mint Fresh|clean, light|fresh, health app, hygiene, mint, kids health, utility|#F2FCF8|#06322A|#3F6A60|#0F766E|#FFFFFF|#F43F5E|#C3E8DE|#04201B|#DAF4EC|#5EEAD4|#04201B
+amber-ops|Amber Ops|alert, industrial|operations, logistics, industrial, warning, monitoring, amber|#FFFDF5|#241B05|#6B5A24|#B45309|#FFFFFF|#0F766E|#EBDDB0|#171204|#F6EBC8|#FBBF24|#171204
+berry-wine|Berry Wine|rich, social|wine, dating, events, social, berry, nightlife, premium|#FFF7FA|#2D0A1E|#6F3F57|#9D174D|#FFFFFF|#CA8A04|#EDCFDC|#1B0612|#F7DDE9|#F472B6|#1B0612
+forest-teal|Forest Teal|natural, trustworthy|insurance, sustainability, agriculture, forest, teal, nonprofit|#F4F9F7|#0C2B26|#40605A|#0B6B5B|#FFFFFF|#D97706|#C7DFD9|#07201C|#DEF0EB|#34D399|#07201C
+sky-pastel|Sky Pastel|airy, friendly|education, kids learning, sky, light blue, onboarding, soft|#F5FAFF|#0B2A4A|#456482|#1D6FD8|#FFFFFF|#F59E0B|#CADDF0|#071B31|#DFEBF8|#7DB8FF|#071B31
+copper-craft|Copper Craft|artisanal, warm|craft, brewery, barber, workshop, copper, heritage, vintage|#FBF5EE|#2A1A10|#6A5240|#9A4A1A|#FFFFFF|#1F5F5B|#E5D3BF|#1A0F08|#F2E4D3|#E8955A|#1A0F08
+steel-industrial|Steel Industrial|robust, neutral|industrial, manufacturing, b2b hardware, engineering, steel, construction|#F6F7F9|#14181F|#4D5563|#1F5FBF|#FFFFFF|#E5A100|#CDD2DA|#0C0F14|#E4E7EC|#6EA2F5|#0C0F14
+lavender-haze|Lavender Haze|dreamy, gentle|meditation, sleep, journaling, lavender, mental health, gentle|#FAF8FF|#231A3A|#615880|#6D5BD0|#FFFFFF|#E879A6|#E2DDF3|#150F26|#ECE8FA|#B4A7F5|#150F26
+retro-sunset|Retro Sunset|nostalgic, warm|retro, 70s, synthwave, sunset, nostalgia, music, orange|#FFF8EE|#2B1408|#6B4A33|#C2410C|#FFFFFF|#7E22CE|#EBD5BC|#1B0C05|#F8E5CF|#FB923C|#1B0C05
+mid-century-teal|Mid Century Teal|vintage, balanced|mid-century, furniture, cafe, museum, teal mustard, design|#FBF7EC|#16302F|#4F6563|#0F6B6B|#FFFFFF|#C98A10|#E1D8BD|#0E2120|#EEE8D2|#4FC3C3|#0E2120
+news-ink|News Ink|serious, factual|news, media, journalism, blue links, editorial, civic, press|#FFFFFF|#111827|#4B5563|#1D4ED8|#FFFFFF|#B91C1C|#D1D5DB|#0B0F19|#E5E7EB|#7BA2FF|#0B0F19
+gov-civic|Gov Civic|plain, accessible|government, civic, public service, accessibility, high contrast, forms|#FFFFFF|#0B0C0C|#505A5F|#1D70B8|#FFFFFF|#00703C|#B1B4B6|#0B0C0C|#F3F2F1|#5694CA|#0B0C0C
+edu-bright|Edu Bright|motivating, clear|education, learning, course, school, student, progress, gamified|#F8FBFF|#0F2747|#47638A|#2563EB|#FFFFFF|#16A34A|#CFDDF0|#0A1B33|#E1ECFA|#6EA8FF|#0A1B33
+sport-volt|Sport Volt|athletic, intense|sports, fitness, gym, energy, volt, performance, outdoor|#F7F9F4|#0C1204|#4F5A3C|#3F6F00|#FFFFFF|#F97316|#D9E2C5|#080D03|#E5ECD4|#B6F23A|#080D03
+crypto-dark|Crypto Dark|techy, volatile|crypto, web3, defi, trading, dark, purple, wallet|#F8F7FF|#13112B|#524E7A|#5B47E0|#FFFFFF|#10B981|#DAD7F2|#0A0918|#E7E5FB|#9C8CFF|#0A0918
+legal-burgundy|Legal Burgundy|authoritative, formal|legal, law, consulting, formal, burgundy, advisory, heritage|#FBF8F6|#1F1416|#5E4B4E|#7A1F2B|#FFFFFF|#8A6D1E|#E3D6D3|#150C0E|#F0E4E1|#E0838F|#150C0E
+real-estate-sand|Real Estate Sand|warm, premium|real estate, architecture, interior, property, sand, home|#FBF8F3|#232018|#5E5A4B|#2F5D50|#FFFFFF|#B7791F|#E4DDCB|#16140E|#F0EBDD|#7CC4B0|#16140E
+kids-primary|Kids Primary|bold, cheerful|kids, toys, games, primary colors, education, children|#FFFDF4|#14213D|#4A5878|#CC2936|#FFFFFF|#1D4ED8|#EADFB5|#0D1630|#F4EDD0|#FF7A85|#0D1630
+mono-blue-data|Data Blue|analytical, calm|analytics, bi, reports, data viz, dashboards, blue, charts|#F7F9FC|#0F1B2D|#4A5A70|#1A5FB4|#FFFFFF|#D97706|#D3DBE6|#0A121F|#E3E9F2|#6AA6F0|#0A121F
+pa-bank-green|Vault Green|steady, secure|bank,savings,finance,secure,trust,green,deposit,credit union|#F4F8F5|#10241A|#46594E|#14633D|#FFFFFF|#C9A227|#CFDCD3|#0C1A14|#E4F0E8|#5FD39A|#05160D
+pa-cover-navy|Cover Navy|protective, calm|insurance,policy,claims,navy,blue,coverage,safe,broker|#F5F6FA|#141B33|#4A5270|#26358F|#FFFFFF|#E0A526|#D3D7E4|#0E1224|#E6E9F5|#8E9CF2|#0A0F26
+pa-loan-plum|Loan Plum|approachable, premium|lending,mortgage,loan,plum,purple,fintech,credit,consumer|#FAF6F9|#2A1424|#6A4C60|#7A2465|#FFFFFF|#E58A5C|#E3D3DD|#1E1019|#F5E6EF|#E58AC9|#2A0E22
+pa-card-teal|Card Teal|crisp, modern|payments,card,neobank,teal,wallet,transfer,fintech,cyan|#F3F7F8|#0F2328|#44595E|#0B6475|#FFFFFF|#F26B4F|#CDDADD|#0A1C20|#DDEEF1|#52CBE0|#03171B
+pa-wealth-bronze|Wealth Bronze|established, quiet|wealth,private bank,investing,bronze,brown,advisor,pension,heritage|#FAF7F2|#271D12|#66563F|#7A4B14|#FFFFFF|#2F5C4A|#E2D8C8|#1B150E|#F3EBDD|#E6A95E|#24150A
+pa-clinic-aqua|Clinic Aqua|clean, reassuring|clinic,medical,hospital,patient,aqua,teal,healthcare,doctor|#F2FAFA|#0E2A2C|#3F5F61|#0A6E6E|#FFFFFF|#F0916B|#CBE3E3|#08201F|#DAF2F0|#4FD6CC|#022120
+pa-pharmacy-red|Pharmacy Red|urgent, caring|pharmacy,prescription,red,care,drugstore,health,emergency,first aid|#FFF8F7|#2B1210|#6B4642|#B3261E|#FFFFFF|#1F6FB5|#EBD3D0|#231210|#FBE9E6|#FF8A80|#2D0805
+pa-mind-lilac|Mind Lilac|gentle, safe|mental health,therapy,lilac,purple,meditation,wellbeing,counseling,sleep|#F8F6FD|#221A3A|#5B5278|#5B3FB5|#FFFFFF|#E8A0BF|#DDD6EE|#17122A|#ECE7FA|#B7A2F5|#1B0F42
+pa-pediatric-sky|Pediatric Sky|friendly, trustworthy|pediatric,children health,blue,sky,family,dental,vaccine,clinic|#F3F9FF|#10243D|#435B78|#1565C0|#FFFFFF|#FFB300|#CCDDEE|#0B1B2E|#E0EEFB|#7DB8F5|#051A33
+pa-wellness-sage|Wellness Sage|restorative, earthy|wellness,spa,yoga,nutrition,sage,olive,holistic,fitness|#F6F8F2|#1E2616|#525F44|#4A6B1F|#FFFFFF|#D9822B|#D8DFCB|#151B10|#E8EFDC|#A4D067|#121F04
+pa-school-chalk|Chalkboard Green|focused, classic|school,classroom,teacher,education,green,learning,students,lms|#F7F7F2|#1D2A24|#4F5E55|#2E6B4F|#FFFFFF|#F2B134|#DDDDD0|#14211C|#E8F0EA|#7FD1A6|#08231A
+pa-kids-orange|Playroom Orange|cheerful, warm|kids,toddler,preschool,orange,play,children,learning app,parents|#FFF9F0|#2E1B08|#6E5236|#B54708|#FFFFFF|#2A9D8F|#EFDDC4|#231609|#FDEFD9|#FFA45B|#2B1100
+pa-campus-indigo|Campus Indigo|scholarly, vibrant|university,campus,course,indigo,students,lecture,alumni,academic|#F6F5FC|#1C1840|#53507C|#4338CA|#FFFFFF|#D97706|#DCDAF0|#12102B|#E9E8FA|#A5A0F8|#130E4D
+pa-lingua-pink|Lingua Pink|playful, expressive|language learning,pink,magenta,flashcards,tutor,quiz,vocabulary,study|#FFF6FA|#35112A|#744060|#B0176B|#FFFFFF|#00A6A6|#F0D3E3|#26101E|#FCE6F1|#FF8FC5|#3A0620
+pa-civic-bluegray|Civic Bluegray|plain, official|government,agency,civic,services,forms,public sector,blue,gray|#F6F7F9|#1B2430|#4A5565|#1F4E8C|#FFFFFF|#B8860B|#D6DAE0|#121820|#E5EAF0|#8DB6EB|#07213F
+pa-municipal-brown|Municipal Brick|grounded, local|city hall,municipal,permits,brown,council,town,utilities,community|#F8F5F0|#2A2118|#62554A|#7B3F1D|#FFFFFF|#2D6A8F|#E0D7CA|#1D1712|#F1E9DE|#E3A072|#2A1305
+pa-ballot-crimson|Ballot Crimson|serious, civic|election,vote,campaign,crimson,red,politics,democracy,petition|#FBF7F6|#241618|#64484B|#A31C2E|#FFFFFF|#1D3E7A|#E6D5D6|#1F1315|#F7E7E8|#F28B97|#3B0710
+pa-public-forest|Public Parks|open, dependable|parks,recreation,forestry,green,public land,conservation,permits,outdoors|#F3F8F2|#14281A|#455F4B|#1E6B35|#FFFFFF|#B9861B|#D0E0D1|#0F1E13|#E1F0E3|#7EDB96|#04200E
+pa-flow-cobalt|Flow Cobalt|efficient, bright|saas,productivity,workspace,cobalt,blue violet,teams,dashboard,b2b|#F7F8FD|#161A35|#4E557D|#3B4CCA|#FFFFFF|#00B8A9|#DADDF0|#0F1226|#E7E9FA|#98A6FF|#0E1550
+pa-notes-lemon|Notes Lemon|light, scribbly|notes,docs,writing,lemon,yellow,olive,notebook,wiki,knowledge|#FFFDF2|#26230F|#61592C|#6B5B00|#FFFFFF|#D1481F|#EAE5C4|#1D1B0A|#F6F2D3|#E8D44D|#231F00
+pa-crm-coral|CRM Coral|energetic, personable|crm,sales,coral,orange,pipeline,outreach,contacts,startup|#FFF7F5|#2A1512|#6B4A44|#C2410C|#FFFFFF|#0E7490|#F0D8D2|#221310|#FCEAE5|#FF9166|#2E1004
+pa-calendar-emerald|Calendar Emerald|organized, fresh|calendar,scheduling,booking,emerald,green,planner,tasks,habit|#F4FAF7|#0F2A1F|#3F6050|#0B7A55|#FFFFFF|#7C3AED|#CFE5DB|#0A211A|#D9F2E7|#43DBA2|#022317
+pa-board-orchid|Board Orchid|creative, collaborative|project management,kanban,orchid,magenta,purple,agile,team,roadmap|#F8F7F9|#211C26|#5A5262|#A21CAF|#FFFFFF|#0891B2|#E0DBE5|#1A1520|#EFE9F4|#E88BF2|#36063D
+pa-prompt-violet|Prompt Violet|futuristic, thoughtful|ai,llm,assistant,chatbot,violet,prompt,machine learning,agents|#F6F4FB|#1F1636|#5A4E7C|#6D3FD0|#FFFFFF|#F59E0B|#DDD6EC|#0D0A18|#ECE8F8|#B79CFF|#1A0A45
+pa-compile-orange|Compile Orange|sharp, builder|developer tools,compiler,build,orange,ci,code,open source,cli|#FAF8F6|#1E1A17|#5A524B|#C2410C|#FFFFFF|#2563EB|#E2DCD6|#161210|#F0EAE4|#FF9A5C|#2A0F00
+pa-repo-mint|Repo Mint|technical, calm|git,repository,devops,mint,green,gray,api,docs,engineering|#F6F8F7|#151B19|#4A5753|#0F7B5C|#FFFFFF|#D97706|#D8E0DD|#101413|#E4EBE8|#4FD6A5|#03231A
+pa-agent-cyan|Agent Cyan|precise, luminous|agents,automation,cyan,inference,observability,monitoring,cloud,data|#F1FAFD|#0B2530|#3D5B68|#0A6C8F|#FFFFFF|#E5484D|#C9E2EB|#07181F|#D8EEF5|#4CC9F0|#01212C
+pa-shell-magenta|Shell Magenta|bold, hacker-lite|terminal,shell,magenta,devtool,command line,plugin,editor,hobbyist|#FBF5FA|#2B0F26|#6A4263|#A3195B|#FFFFFF|#0EA5A5|#EBD3E4|#1A0B17|#F8E5F3|#FF7DB8|#3A0520
+pa-market-ember|Market Ember|busy, persuasive|marketplace,ecommerce,deals,sale,orange red,retail,checkout,shop|#FFF8F4|#2B1710|#6B4A3C|#C0360C|#FFFFFF|#1D4ED8|#F0DACD|#1F1410|#FCEBE2|#FF9068|#340F00
+pa-boutique-rose|Boutique Noir|chic, editorial|boutique,fashion,luxury,black,rose,clothing,lookbook,beauty|#FAF8F8|#1A1415|#5A4D4F|#2B2B2B|#FFFFFF|#D4607A|#E5DEDF|#121011|#F2ECEC|#F0C0C8|#1A1415
+pa-thrift-olive|Thrift Olive|resourceful, casual|thrift,secondhand,vintage,olive,resale,vinted,circular,marketplace|#F8F7EE|#26260F|#5D5C2E|#5C6B0F|#FFFFFF|#C2410C|#E1E0C8|#1A1A0C|#F0F0D6|#C2D84F|#1D2400
+pa-grocery-lime|Grocery Lime|fresh, speedy|grocery,delivery,lime,produce,supermarket,fresh,basket,green|#F7FBEF|#1B2A0B|#4C6030|#3F7A00|#FFFFFF|#E11D48|#DAE6C6|#121E08|#E6F2D3|#9EE04A|#152B00
+pa-voyage-ocean|Voyage Ocean|adventurous, open|travel,flights,booking,ocean,blue,vacation,cruise,tours|#F2F9FB|#0C2631|#3E5E6B|#00718F|#FFFFFF|#FF7A59|#CBE2E9|#071C26|#D9EEF5|#4FC3E8|#002B3C
+pa-resort-sunset|Resort Sunset|indulgent, sunny|resort,hotel,beach,sunset,coral,pink,spa,getaway|#FFF6F3|#35150F|#754838|#B83227|#FFFFFF|#0D9488|#F2D9D1|#261210|#FDEAE4|#FF8F7A|#3A0A04
+pa-hostel-mustard|Hostel Mustard|social, budget|hostel,backpacker,mustard,budget travel,guesthouse,community,stay,ochre|#FFFBEF|#2B2208|#66552A|#8A5A00|#FFFFFF|#0F766E|#EFE3BD|#1F1906|#FAF1CF|#F5C54A|#2B1D00
+pa-alpine-lodge|Alpine Lodge|rustic, serene|lodge,ski,mountain,cabin,pine,green,retreat,hospitality|#F5F6F4|#1C241F|#505C55|#355E3B|#FFFFFF|#B4531C|#DADFDA|#121712|#E6EBE6|#8FC796|#0A2410
+pa-farm-umber|Farm Umber|honest, rooted|farm,agriculture,harvest,umber,brown,market,grain,rural|#FBF8EE|#2A2410|#615830|#6E4C1E|#FFFFFF|#4D7C0F|#E8E0C3|#1E1A0C|#F4EDD0|#E8C25A|#2A1F00
+pa-chili-kitchen|Chili Kitchen|hungry, lively|restaurant,menu,chili,red,food delivery,cafe,kitchen,recipes|#FFF6F2|#2C0F0A|#6D4036|#B91C1C|#FFFFFF|#CA8A04|#F1D6CD|#200E0B|#FBE8E3|#FF8B80|#3A0805
+pa-greenhouse|Greenhouse|lush, growing|greenhouse,garden,plants,agritech,leaf,green,organic,seeds|#F2FAF0|#11290F|#3F6040|#2A7D2E|#FFFFFF|#E76F51|#CDE5CB|#0B1D0B|#DCF2DB|#6FDD74|#052208
+pa-coffee-roast|Coffee Roast|cozy, crafted|coffee,roaster,bakery,brown,cafe,espresso,artisan,tea|#F9F4EF|#2A1B12|#66503F|#6F3F22|#FFFFFF|#2C7A7B|#E4D6CA|#1A110C|#F2E6DB|#D9A27A|#2B1608
+pa-solar-gold|Solar Gold|optimistic, powerful|solar,energy,gold,amber,renewable,power,utility,panels|#FFFAEB|#2A2000|#66540F|#8F5B00|#FFFFFF|#1D4ED8|#F0E3B5|#1C1700|#FBF0C4|#FFC933|#2B1F00
+pa-grid-voltage|Grid Voltage|electric, reliable|utilities,grid,electric,voltage,blue,billing,smart meter,power|#F2F7FF|#0A1F44|#3D5780|#0050C8|#FFFFFF|#F5A300|#CDDBF2|#06122B|#DCE8FC|#6AA6FF|#00204F
+pa-hydro-lagoon|Hydro Lagoon|flowing, clean|water,hydro,lagoon,utility,turquoise,wind,environment,monitoring|#F0FBF9|#0A2B27|#3A6560|#07716B|#FFFFFF|#E8590C|#C7E6E1|#061F1D|#D4F2EE|#3FD9C8|#002724
+pa-counsel-spruce|Counsel Spruce|discreet, sober|law firm,legal,attorney,spruce,charcoal,compliance,contracts,green|#F6F6F4|#1D1F1D|#525652|#24473A|#FFFFFF|#A6842C|#DCDDD8|#121413|#E9EBE8|#8CC4AC|#0C2018
+pa-advisory-copper|Advisory Copper|confident, polished|consulting,advisory,strategy,navy,copper,management,b2b,partners|#F7F6F4|#14213D|#4D5670|#1B3A6B|#FFFFFF|#B8642D|#DEDCD6|#0C1527|#E8EBF3|#94B3E8|#0A1E3F
+pa-chambers-aubergine|Chambers Aubergine|formal, distinguished|chambers,barrister,aubergine,purple,notary,advisory,estate planning,formal|#F8F5F8|#25172A|#61506A|#5E2A6E|#FFFFFF|#C79A3B|#E3DBE6|#191020|#F0E8F4|#D3A0E6|#2D0B38
+pa-realty-brick|Realty Brick|solid, welcoming|real estate,homes,brick,listing,agent,rental,housing,terracotta|#FAF6F3|#2A1A14|#685043|#9A3B1E|#FFFFFF|#2F6F73|#E6D9D0|#1D1310|#F4E7DF|#F0A084|#35120A
+pa-estate-harbor|Estate Harbor|prestigious, airy|property,estate,luxury homes,slate blue,gold,broker,commercial,investment|#F4F6F9|#172233|#4B5A70|#2D5A8A|#FFFFFF|#C29B2E|#D5DCE5|#0E1722|#E3EAF3|#8EC0F0|#072540
+pa-loft-concrete|Loft Concrete|urban, minimal|loft,architecture,concrete,gray,coworking,design,studio,neutral|#F3F3F2|#1F1F1E|#575755|#3F3F46|#FFFFFF|#E4572E|#D9D9D6|#141414|#EDEDEB|#D4D4D8|#18181B
+pa-freight-hazard|Freight Hazard|loud, industrial|freight,trucking,logistics,yellow,black,warehouse,fleet,construction|#FAFAF5|#1A1A12|#55553F|#1F1F14|#FFD60A|#E6B800|#DDDDCF|#151510|#F0F0E0|#FFD60A|#1A1A00
+pa-warehouse-steel|Warehouse Steel|systematic, sturdy|warehouse,supply chain,inventory,steel,indigo,manufacturing,erp,shipping|#F4F5F8|#1A2033|#4C5470|#3D4F8F|#FFFFFF|#E8A317|#D8DBE6|#11151F|#E6E9F2|#9FB0F2|#131B45
+pa-plant-safety|Plant Safety|careful, productive|factory,safety,plant,lime green,mining,machinery,compliance,industrial|#F4F8EE|#18260E|#4B5F34|#2F6B0A|#FFFFFF|#F59E0B|#D9E4C9|#10190A|#E5EFD5|#8ED04A|#122200
+pa-charity-heart|Charity Heart|compassionate, urgent|nonprofit,charity,donate,fundraising,rose,crimson,volunteer,relief|#FFF5F6|#3A0F18|#7A404B|#C2185B|#FFFFFF|#2E7D6B|#F2D3D8|#260E13|#FCE6EA|#FF8FA9|#430517
+pa-glacier-ice|Glacier Ice|cool, hopeful|climate,glacier,ice,blue,sustainability,research,environment,carbon|#F1F8FC|#0D2233|#3E5870|#1B6CA8|#FFFFFF|#2BA84A|#CCDFEC|#0A1A26|#DCEBF6|#7BC3F2|#04263F
+pa-gazette-sepia|Gazette Sepia|authoritative, classic|news,media,newspaper,magazine,sepia,red,editorial,journalism|#FAF6EE|#1F1A12|#5C5243|#A4262C|#FFFFFF|#1F4E79|#E4DCCB|#17130D|#F1EADB|#F08A8F|#3A0509
+pb-neon-mint|Neon Mint Grid|cyber, electric|neon,cyber,mint,futuristic,gaming,tech,glow|#F0FFF8|#06241A|#2F5E4D|#00775A|#FFFFFF|#FF2E88|#B5E8D3|#04140F|#D9FFF0|#2CFFB4|#022016
+pb-laser-pink|Laser Pink|cyber, hot|neon,pink,synthwave,club,cyber,vivid,night|#FFF2F9|#2A0818|#6B3052|#C4005F|#FFFFFF|#00B8D9|#EBC3D8|#14040C|#FFE3F1|#FF5CAA|#2A0818
+pb-acid-lime|Acid Lime|neon, loud|acid,lime,rave,streetwear,bold,green,energy|#F8FFE0|#1A2200|#4D5C14|#2E5E00|#FFFFFF|#FF4D00|#D5E3A6|#0F1400|#F1FFC2|#C6FF3D|#1A2200
+pb-ultraviolet-night|Ultraviolet Night|neon, nocturnal|ultraviolet,purple,nightlife,club,glow,dj,electric|#F6F0FF|#1B0A38|#5B4290|#5A1FD1|#FFFFFF|#00D1FF|#D2C3EE|#0D0522|#EBDDFF|#A98BFF|#150633
+pb-cyan-circuit|Cyan Circuit|cyber, technical|cyan,circuit,hud,sci-fi,dashboard,tech,blue|#EEFCFF|#05242B|#2D5F6B|#00677F|#FFFFFF|#FF7A00|#B3DDE6|#031A20|#D2F7FF|#3DDCFF|#031A20
+pb-cotton-candy|Cotton Candy|pastel, sweet|pastel,candy,pink,blue,kids,dessert,cute|#FFF4FA|#3B1030|#7A4568|#B0307F|#FFFFFF|#58C7E8|#F0CBE0|#2A1026|#FFE6F4|#FF9ED2|#3B1030
+pb-macaron-box|Macaron Box|pastel, delicate|macaron,pastel,bakery,french,pistachio,rose,soft|#FBF8EF|#3A3322|#6E6548|#437040|#FFFFFF|#E58FA8|#E0D9BF|#1F2318|#F2EEDC|#B5DDA6|#1F2318
+pb-lilac-cloud|Lilac Cloud|pastel, dreamy|lilac,pastel,cloud,gentle,lavender,journal,app|#F8F4FF|#2B2144|#66598A|#7347C9|#FFFFFF|#FFB4C8|#DAD0F0|#1C1530|#EFE8FF|#C4AAFF|#1C1530
+pb-peach-fizz|Peach Fizz|pastel, juicy|peach,soda,summer,orange,pastel,drink,fresh|#FFF5EE|#42200F|#7D4A32|#B8461E|#FFFFFF|#6CCFB8|#F2D2BE|#2B160D|#FFE8D8|#FFA97E|#2B160D
+pb-baby-mint|Baby Mint Nursery|pastel, gentle|baby,nursery,mint,pastel,family,care,soft|#F0FAF6|#17362B|#4F6E62|#2F7D66|#FFFFFF|#F7B7A3|#C9E3D8|#10241D|#DFF5EC|#8EDDC0|#10241D
+pb-bubblegum-pop|Bubblegum Pop|candy, playful|bubblegum,pop,kids,toy,pink,fun,game|#FFF0F6|#4A0F2B|#85395F|#CC1066|#FFFFFF|#FFD23F|#F3C4D8|#32091D|#FFE0EC|#FF7DB3|#32091D
+pb-clay-earth|Clay and Earth|earthy, organic|clay,earth,pottery,organic,handmade,terracotta,natural|#F6EFE6|#3A2A1E|#6F5744|#8A4B2D|#FFFFFF|#6B7F4E|#DACBB9|#211812|#F1E5D6|#D9A07F|#211812
+pb-moss-bark|Moss and Bark|forest, organic|moss,bark,forest,woodland,outdoor,eco,green|#F1F3EA|#232B1A|#59644A|#3D6128|#FFFFFF|#A8743A|#CFD6BF|#141A0E|#E4EBD5|#A3CF7E|#141A0E
+pb-kelp-garden|Kelp Garden|organic, marine|kelp,seaweed,vegan,organic,green,food,sustainable|#EFF6F1|#12301F|#476553|#1F6B45|#FFFFFF|#E8A33D|#C3DACA|#0C1F15|#DDF1E4|#6FD6A0|#0C1F15
+pb-oat-milk|Oat Milk|earthy, minimal|oat,cream,beige,cafe,minimal,natural,coffee|#F7F2E9|#2E261C|#6A5E4D|#7A5230|#FFFFFF|#B68D5B|#DDD3C0|#1D1812|#EFE6D6|#D8B48A|#1D1812
+pb-champagne-noir|Champagne Noir|luxury, metallic|champagne,luxury,gold,evening,jewelry,premium,elegant|#FAF5EA|#1E1A12|#5E5543|#7A5C14|#FFFFFF|#B08D3C|#DDD0B3|#12100B|#F4EAD0|#E3C677|#12100B
+pb-platinum-silk|Platinum Silk|luxury, cool|platinum,silver,metallic,watch,tech,premium,minimal|#F3F4F6|#1B1F26|#555D6B|#3A4455|#FFFFFF|#8A94A6|#D0D4DB|#101318|#EAEDF2|#B9C4D8|#101318
+pb-emerald-vault|Emerald Vault|luxury, deep|emerald,vault,banking,private,gold,wealth,green|#F2F8F4|#0C2A1E|#456556|#0B6B47|#FFFFFF|#C09A3E|#C6DACE|#07150F|#DDF0E5|#4FD09A|#07150F
+pb-rose-gold|Rose Gold Atelier|luxury, soft|rose gold,beauty,atelier,cosmetics,pink,metallic,feminine|#FFF4F1|#3A1F1D|#7A4A47|#A44440|#FFFFFF|#D9A08F|#EBCFC8|#241311|#FFE8E2|#F0A99C|#241311
+pb-bronze-age|Bronze Age|metallic, heritage|bronze,heritage,whisky,craft,brown,antique,warm|#F7F0E4|#2B1D0F|#66513A|#80510F|#FFFFFF|#3E7A74|#DCCDB2|#1A1209|#F0E3CC|#E0A650|#1A1209
+pb-diner-50s|Fifties Diner|retro, 50s|1950s,diner,retro,red,aqua,jukebox,americana|#FFF9EC|#2A1417|#6A3A3E|#B01E2F|#FFFFFF|#2BB3A8|#EAD6B8|#1A0E10|#FFEFD6|#FF7A85|#1A0E10
+pb-atomic-age|Atomic Age|retro, 50s|atomic,mid-century,boomerang,orange,teal,space age|#F4F8F2|#14312F|#4A6663|#0E6C6A|#FFFFFF|#F26B21|#C8DAD3|#0C1F1E|#DFF1EC|#58D1C8|#0C1F1E
+pb-seventies-sun|Seventies Sunburst|retro, 70s|1970s,sunburst,orange,brown,mustard,groovy,vintage|#FFF4DD|#3A1F0A|#7A4B24|#B4470A|#FFFFFF|#E6A817|#EBD3A4|#241206|#FFE9C2|#FFA24D|#241206
+pb-avocado-kitchen|Avocado Kitchen|retro, 70s|avocado,olive,harvest,groovy,kitchen,retro,home|#F6F3DF|#2C2B10|#625F2E|#5A6310|#FFFFFF|#C4691F|#DDD8B0|#1B1A0A|#EEEBC8|#C9D45A|#1B1A0A
+pb-synthwave-84|Synthwave 84|retro, 80s|1980s,synthwave,outrun,grid,purple,pink,neon,vhs|#FBF1FF|#260A3D|#68407F|#9B1FB5|#FFFFFF|#FF5E8A|#E3C6EE|#1A0630|#F7DDFF|#FF7AD9|#1A0630
+pb-memphis-squiggle|Memphis Squiggle|retro, 80s|memphis,postmodern,squiggle,geometric,teal,yellow,pink|#FFFDF2|#1B1B3A|#55557A|#0F7C86|#FFFFFF|#FF5FA2|#E7E1B8|#12122B|#FFF8D6|#4FE0D0|#12122B
+pb-nineties-mall|Nineties Mall|retro, 90s|1990s,mall,blue,arcade,cassette,teal,nostalgia|#F2F4FF|#1C1F4A|#575C8C|#2D4BD0|#FFFFFF|#00B7A8|#CBD0EE|#101230|#E2E6FF|#8FA3FF|#101230
+pb-grunge-flannel|Grunge Flannel|retro, 90s|grunge,flannel,plaid,red,olive,rock,indie|#F3EFE8|#2A2420|#645A52|#9A2B22|#FFFFFF|#4E6B3A|#D8CFC2|#1A1613|#EDE4D6|#E0766B|#1A1613
+pb-y2k-chrome|Y2K Chrome|retro, y2k|y2k,chrome,bubble,silver,blue,futuristic,2000s|#EEF5FF|#10224A|#4A5F8C|#1E54D6|#FFFFFF|#FF6FC8|#C2D2EC|#0A1530|#DCE9FF|#7FB0FF|#0A1530
+pb-y2k-bubblegum|Y2K Bubblegum|retro, y2k|y2k,pink,glossy,flip phone,cyber,candy,2000s|#FFF1FB|#3A0A3C|#7A3F7C|#B5169E|#FFFFFF|#3ADCEB|#EFC6EA|#240626|#FFE3F8|#FF86E8|#240626
+pb-brutal-yellow|Brutal Yellow|brutalist, loud|brutalist,yellow,black,raw,high-contrast,bold,web|#FFE94A|#000000|#2B2B2B|#000000|#FFE94A|#E5002B|#000000|#111111|#FFE94A|#FFE94A|#000000
+pb-brutal-concrete|Brutal Concrete|brutalist, raw|concrete,gray,raw,brutalism,architecture,stark,mono|#E4E4E2|#0F0F0F|#3E3E3E|#1A1A1A|#FFFFFF|#FF4400|#8C8C8A|#161616|#F0F0EE|#FFFFFF|#161616
+pb-hicontrast-blue|High Contrast Blue|high-contrast, accessible|accessible,wcag,high-contrast,blue,white,clear,low-vision|#FFFFFF|#000000|#333333|#0033CC|#FFFFFF|#B30000|#6B6B6B|#000000|#FFFFFF|#7FB2FF|#000000
+pb-duotone-magenta|Duotone Magenta Blue|duotone, bold|duotone,magenta,blue,gradient,poster,music,creative|#F5F0FF|#1A1450|#554F8F|#3B2FD0|#FFFFFF|#E6007E|#CFC8EE|#0E0A33|#EBE6FF|#9C94FF|#0E0A33
+pb-sprint-orange|Sprint Orange|sports, energy|sports,fitness,run,orange,energy,athletic,gym|#FFF5EC|#2B1405|#734523|#BF3F00|#FFFFFF|#0A84A8|#F0D4BC|#1C0D03|#FFE8D4|#FF9140|#1C0D03
+pb-spa-eucalyptus|Spa Eucalyptus|wellness, calm|spa,eucalyptus,wellness,massage,calm,green,self-care|#EFF6F3|#173630|#4E6B64|#2F7568|#FFFFFF|#D9B88F|#C9DED8|#0E2220|#DFF1EC|#8FD5C6|#0E2220
+pb-newsprint|Newsprint Gray|editorial, paper|newspaper,editorial,magazine,serif,gray,journal,print|#EFEDE8|#1C1B19|#58554F|#1F3A5F|#FFFFFF|#B3261E|#CBC7BE|#141413|#E9E6E0|#8DB4F0|#141413
+pb-parchment-ledger|Parchment Ledger|editorial, antique|parchment,ledger,manuscript,history,sepia,archive,library|#F3E9D2|#2E2214|#6A5638|#6B3A12|#FFFFFF|#2F5D62|#D9C9A3|#1C150B|#EFE2C4|#E0A96A|#1C150B
+pb-magazine-cover|Magazine Cover|editorial, fashion|magazine,cover,fashion,serif,black,red,glossy|#FFFFFF|#111111|#545454|#C8102E|#FFFFFF|#111111|#D9D9D9|#0E0E0E|#F5F5F5|#FF5A6E|#0E0E0E
+pb-blueprint-paper|Blueprint Paper|editorial, technical|blueprint,drafting,architecture,engineering,paper,cyan|#EAF2F7|#0F2B40|#46657A|#0B5C8E|#FFFFFF|#E0752B|#BBD0DD|#08202F|#D5E9F5|#6CC0F0|#08202F
+pb-tidal-pool|Tidal Pool|ocean, aqua|ocean,tide,aqua,beach,marine,water,turquoise|#EDFAFA|#08303A|#3F6670|#0A7487|#FFFFFF|#FF8A5C|#B8DDE1|#052229|#D3F5F8|#4DD6E8|#052229
+pb-deep-sea|Deep Sea|ocean, deep|deep,sea,navy,abyss,submarine,dive,bioluminescent|#E9EFF8|#0A1F3F|#425A7D|#14408F|#FFFFFF|#00C2A8|#B7C6DD|#030D1F|#D6E4FA|#5FA8FF|#030D1F
+pb-clear-sky|Clear Sky Morning|sky, airy|sky,morning,cloud,weather,travel,airline,light-blue|#F0F8FF|#14304D|#4A6783|#1767B8|#FFFFFF|#FFB13B|#C5DCEE|#0B1C2E|#DCEEFF|#7DB9F5|#0B1C2E
+pb-pine-forest|Pine Forest|forest, deep|pine,forest,evergreen,hiking,camp,outdoor,national park|#EEF4EE|#10281B|#4A6454|#1D5C3A|#FFFFFF|#C46A2B|#C5D6C9|#08150E|#DCEBDD|#7ACB97|#08150E
+pb-desert-dune|Desert Dune|desert, warm|desert,dune,sand,arid,canyon,travel,tan|#FAF0E0|#3B2410|#7A5833|#A0501A|#FFFFFF|#3B8C8A|#E5D2B0|#241608|#F7E6C8|#E8A25E|#241608
+pb-cactus-bloom|Cactus Bloom|desert, fresh|cactus,southwest,bloom,sage,pink,boho,succulent|#F2F5EA|#24301C|#5A664C|#3F6B3B|#FFFFFF|#E8528C|#D3DAC1|#161E11|#E5ECD6|#9ED48F|#161E11
+pb-golden-hour|Golden Hour|sunset, warm|sunset,golden,hour,amber,warm,glow,travel|#FFF6E5|#3D2108|#7C5126|#B35900|#FFFFFF|#E8536A|#F0D8AC|#261404|#FFEACB|#FFB347|#261404
+pb-dusk-horizon|Dusk Horizon|sunset, dramatic|dusk,horizon,twilight,magenta,orange,gradient,evening|#FFF0F3|#3A0F2A|#7A3A62|#B21E5C|#FFFFFF|#FF8A3D|#EFC7D4|#230818|#FFE0EB|#FF7DA8|#230818
+pb-glacier-frost|Glacier Frost|winter, cool|winter,glacier,ice,frost,cold,snow,pale blue|#F1F8FB|#12303F|#4A6877|#1B6E8C|#FFFFFF|#7FD3E6|#C9DEE8|#0A1D28|#DAF0F8|#7ED6F2|#0A1D28
+pb-snow-spruce|Snowfall Spruce|winter, festive|snow,spruce,holiday,christmas,cabin,cozy,red|#F7FAF8|#14281F|#51655B|#B3202F|#FFFFFF|#1F5C3F|#CFDCD4|#0C1A14|#EAF3EE|#FF8B93|#0C1A14
+pb-ruby-jewel|Ruby Jewel|jewel, rich|ruby,jewel,red,velvet,gemstone,luxury,deep|#FFF1F3|#3B0614|#7A2E42|#A00F36|#FFFFFF|#D4A24C|#EFC5CD|#240309|#FFE0E6|#FF7C98|#240309
+pb-sapphire-jewel|Sapphire Jewel|jewel, deep|sapphire,jewel,blue,royal,gemstone,velvet,rich|#EFF3FF|#0B1B4D|#46528C|#1B3FB0|#FFFFFF|#E3A92F|#C3CCEE|#060E2E|#DDE5FF|#8CA6FF|#060E2E
+pb-amethyst-geode|Amethyst Geode|jewel, mystic|amethyst,geode,purple,crystal,mystic,gem,wellness|#F7F1FD|#2A0F44|#6A4685|#7B2CBF|#FFFFFF|#2EC4B6|#DCCBEA|#190829|#EEDDFC|#C79BFF|#190829
+pb-nordic-birch|Nordic Birch|scandinavian, minimal|nordic,scandinavian,birch,minimal,light,home,furniture|#F6F6F3|#22262B|#5C636B|#2F5D8A|#FFFFFF|#D98E5F|#DADAD4|#16181B|#ECEDEA|#9CC4EE|#16181B
+pb-esports-arena|Esports Arena|gaming, intense|esports,gaming,arena,twitch,red,stream,competitive|#F4F4F7|#14141F|#505063|#D01F3C|#FFFFFF|#00A3FF|#CACAD6|#0B0B12|#EDEDF5|#FF5C74|#0B0B12

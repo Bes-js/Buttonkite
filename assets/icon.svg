@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Buttonkite">
+<g fill="#3F54F5">
+  <path d="M26 43Q24.5 48.5 20 51.5Q16.5 54 15 56" fill="none" stroke="#3F54F5" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M-4.6 -2.7Q-4.6 -3.6 -3.7 -3.1L0 -1.1L3.7 -3.1Q4.6 -3.6 4.6 -2.7V2.7Q4.6 3.6 3.7 3.1L0 1.1L-3.7 3.1Q-4.6 3.6 -4.6 2.7Z" transform="translate(21.5 49) rotate(38)"/>
+  <path d="M-3.7 -2.2Q-3.7 -2.9 -3 -2.5L0 -.8L3 -2.5Q3.7 -2.9 3.7 -2.2V2.2Q3.7 2.9 3 2.5L0 .8L-3 2.5Q-3.7 2.9 -3.7 2.2Z" transform="translate(15 56) rotate(38)"/>
+  <path d="M35.5 7.5Q39.5 4.9 43 8.5L54 19Q58 23 54 27L43.5 34.5L30 22L15.5 33L11 29Q7.8 25.9 11.5 23Z M18.5 36L30 27.5L39.5 37.5L29.5 44.7Q26.7 46.8 23.7 43.9Z"/>
+</g>
+</svg>

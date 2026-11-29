@@ -7,6 +7,8 @@
 | Dizin | Sorumluluk |
 | --- | --- |
 | `skills/buttonkite/` | Ortak giriş dosyası, on yedi teknik referans, kontrast aracı ve Codex skill arayüzü bilgileri |
+| `skills/buttonkite/data/` | Diskte duran aranabilir veri: stil, kural, palet, font, UX, stack, React, grafik, hareket ve ikon (`.psv`, `|` ile ayrılmış) |
+| `skills/buttonkite/scripts/` | `search.mjs` (BM25 arama), `lint-html.mjs` (statik denetim), `check-page.mjs` (Playwright ile tarayıcı kanıtı), `contrast.mjs` |
 | `.blocks/` | Tasarım, geliştirme, iyileştirme, inceleme ve performans iş akışlarının kaynak tanımları |
 | `agents/` | Claude Code ve Cursor için UI/UX, state ve performans inceleyicileri |
 | `.codex/agents/` | Ortak agent profillerinden üretilen Codex TOML dosyaları |
@@ -14,7 +16,8 @@
 | `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/` | Platforma özel plugin manifestleri |
 | `.agents/plugins/` | Codex için yerel plugin kataloğu |
 | `engine/` | Komut ve profil üretimi, tutarlılık kontrolü ve deterministik paketleme |
-| `benchmarks/` | Streaming state sözleşme testi, arayüz denetimi, React performans incelemesi ve tasarım senaryoları |
+| `bin/` | Paketteki portable skill’i seçilen agent dizinine kuran ve güncelleyen CLI |
+| `benchmarks/` | Streaming state sözleşme testi, arayüz denetimi, React performans incelemesi, tasarım senaryoları ve tekrarlı koşuları puanlayan `eval/` |
 | `deploy/`, `dist/` | Yerel paketleme girişi ve sürümlü portable, plugin, Codex profil çıktıları |
 | `.github/workflows/` | Yapı doğrulaması ve paket testleri için CI |
 
@@ -30,5 +33,7 @@ npm run build
 ```
 
 `npm run plan -- performance` ilgili iş akışını ve başlangıç referanslarını gösterir. `npm run build` `dist/` altında sürüm ve içerik özetiyle adlandırılan bir klasör üretir. Aynı girdiler aynı paket yolunu verir. `release.json` her dosyanın SHA-256 özetini içerir. Sürüm değiştiğinde `package.json` ve üç plugin manifestindeki sürümleri birlikte güncelle.
+
+`npm pack --pack-destination ./dist` CLI’ı ve ortak skill’i tek `.tgz` dosyasında paketler. CLI her yönetilen kurulumda dosya özetini kaydeder. Güncelleme önce mevcut kopyayı doğrular ve paket içeriğini geçici bir dizinde hazırlar. [Kurulum](install.md)
 
 Mimari karşılaştırma için [Caveman reposu](https://github.com/JuliusBrussee/caveman) ve [Caveman ürün katmanları](https://docs.caveman.so/caveman/product-model).

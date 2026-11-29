@@ -2,6 +2,8 @@
 
 ## Compose for this product
 
+Start from data, not memory: `node scripts/search.mjs "<product and mood>" --design-system` returns one matched style, palette, font pair, layout, must-haves, and anti-patterns. Add `--css` for ready color tokens. Search one domain with `--domain style|palette|font|reasoning -n 3`, or list ids with `--list`. Treat the result as a starting point; the product's own content and existing tokens win.
+
 For a new visual identity or substantial redesign, define a compact direction before implementation. Choose a source specific to the product and translate it into two or three visible decisions about type, composition, surfaces, or imagery. Describe the primary task, what draws the eye in the first view, and what content earns that prominence. For a bounded change, use the existing visual language and the smallest variation that fits.
 
 | Surface | Shape the first view around |

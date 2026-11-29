@@ -1,0 +1,72 @@
+id|heading|body|mono|mood|keywords|best_for|note
+inter-neutral|Inter|Inter|JetBrains Mono|neutral, modern|saas, dashboard, admin, product, clean, utility|software, dashboards, docs|one variable family keeps requests to 1
+geist-tech|Geist|Geist|Geist Mono|technical, crisp|developer, tools, infra, docs, minimal|dev tools, infra products|pair mono for code and numbers
+plex-engineer|IBM Plex Sans|IBM Plex Sans|IBM Plex Mono|engineered, serious|enterprise, data, b2b, government, technical|enterprise, analytics|full superfamily with serif option
+space-grotesk-tech|Space Grotesk|DM Sans|Space Mono|techy, quirky|startup, web3, ai, futuristic, hardware|AI and hardware startups|use Space Grotesk at 600+ for headings only
+manrope-friendly|Manrope|Manrope|IBM Plex Mono|friendly, geometric|fintech, app, consumer, onboarding, modern|fintech and consumer apps|supports tabular numbers
+plus-jakarta-brand|Plus Jakarta Sans|Plus Jakarta Sans|DM Mono|polished, warm|brand, agency, saas marketing, creative, startup|marketing sites|bold weights give strong hero lines
+dm-serif-editorial|DM Serif Display|DM Sans|DM Mono|editorial, refined|magazine, blog, luxury, publishing, lifestyle|editorial and lifestyle|display serif at 32px and above only
+playfair-lux|Playfair Display|Source Sans 3|Source Code Pro|luxurious, classic|luxury, fashion, hotel, wedding, jewelry|luxury brands|high contrast so avoid under 24px
+cormorant-elegant|Cormorant Garamond|Montserrat|Courier Prime|elegant, delicate|boutique, spa, wedding, perfume, art deco|boutiques and hospitality|light weights fail legibility under 20px
+fraunces-warm|Fraunces|Inter|JetBrains Mono|warm, quirky serif|food, craft, lifestyle, indie, storytelling|food and indie brands|use opsz axis for headings
+lora-reading|Lora|Source Serif 4|Source Code Pro|literary, comfortable|reading, books, essays, long form, academic|long-form reading|18px body at 1.65 leading
+source-serif-news|Source Serif 4|Source Sans 3|Source Code Pro|journalistic, neutral|news, media, journalism, civic, reports|news and reports|optical sizes give strong small text
+newsreader-longform|Newsreader|Inter|JetBrains Mono|bookish, modern|longform, publications, newsletters, essays|publications|variable weights and optical size
+libre-baskerville-classic|Libre Baskerville|Lato|Inconsolata|traditional, authoritative|legal, academic, heritage, formal, finance|legal and academic|body at 17px or more
+space-mono-brutal|Space Mono|Space Grotesk|Space Mono|raw, geeky|brutalist, retro tech, experimental, art|experimental sites|mono body only for short copy
+archivo-bold|Archivo|Archivo|Fira Code|bold, grotesque|poster, swiss, sports, bold, campaigns|posters and sport|width axis allows condensed headings
+bebas-impact|Bebas Neue|Inter|JetBrains Mono|loud, condensed|sports, events, fitness, posters, music|events and fitness|uppercase only and headings only
+unbounded-future|Unbounded|Inter|JetBrains Mono|futuristic, wide|crypto, gaming, ai, y2k, futuristic, launch|launch pages|wide letters need short headlines
+syne-creative|Syne|Inter|Space Mono|artsy, expressive|agency, portfolio, creative, art, fashion|creative studios|extra bold headings are distinctive
+sora-clean-tech|Sora|Sora|Fira Code|clean, tech|fintech, web3, ai, saas, modern|tech marketing|geometric with open apertures
+outfit-friendly|Outfit|Outfit|DM Mono|friendly, rounded geometric|kids, education, consumer, wellness, app|consumer apps|looks soft at medium weight
+nunito-soft|Nunito|Nunito Sans|Fira Mono|soft, rounded|kids, health, community, onboarding, friendly|health and community|rounded terminals read as approachable
+baloo-playful|Baloo 2|Nunito|Fira Mono|playful, chunky|kids, games, toys, snack, cartoon|kids and games|avoid for body text over 2 lines
+fredoka-toy|Fredoka|Nunito|Fira Mono|toy-like, bubbly|kids, toys, claymorphism, learning, fun|children apps|use 500 to 600 for headings
+poppins-popular|Poppins|Poppins|DM Mono|friendly, geometric|ecommerce, startups, pastel, apps, marketing|general consumer|many weights so load only two or three
+work-sans-utility|Work Sans|Work Sans|IBM Plex Mono|practical, grotesque|admin, tools, docs, internal tools, b2b|internal tools|good at small sizes for dense UIs
+dm-sans-minimal|DM Sans|DM Sans|DM Mono|minimal, geometric|minimal, studio, portfolio, saas, wellness|minimal brands|low contrast shapes feel calm
+jetbrains-terminal|JetBrains Mono|JetBrains Mono|JetBrains Mono|developer, terminal|terminal, cli, hacker, dev docs, code|developer products|ligatures optional with font-variant-ligatures
+vt323-retro|VT323|IBM Plex Mono|VT323|retro terminal|retro, pixel, crt, arcade, terminal|retro games|pixel font for headings only
+press-start-arcade|Press Start 2P|Inter|VT323|pixel, arcade|pixel art, 8-bit, indie games, arcade|game jams|display only at 14px multiples
+system-fast|system-ui|system-ui|ui-monospace|native, instant|offline, performance, utility, internal, gov, lightweight|zero-request pages|no font download so best for performance
+fx-bricolage-editorial|Bricolage Grotesque|Public Sans|DM Mono|quirky, editorial|magazine, grotesque, variable, personality, culture, blog, indie|culture magazines and indie media|use the opsz and wdth axes on headings only
+fx-instrument-serif|Instrument Serif|Instrument Sans|Geist Mono|chic, condensed serif|fashion, editorial, portfolio, launch, brand, minimal, elegant|fashion and brand sites|serif has one weight so use large sizes only
+fx-young-serif-cooking|Young Serif|Nunito Sans|Courier Prime|homely, hearty|cooking, recipes, bakery, food blog, cafe, warm, organic|recipe sites and cafes|single weight heading so size up to 36px or more
+fx-roboto-slab-news|Roboto Slab|Roboto|Roboto Mono|sturdy, newsy|news, slab, headlines, portal, media, reliable, sturdy|news portals and blogs|load 700 for headlines and 400 for body
+fx-zilla-slab-brutal|Zilla Slab|Karla|Red Hat Mono|blunt, workmanlike|brutalist, slab, zine, manifesto, indie, raw, print|brutalist and zine style sites|use 700 headings with tight tracking and hard borders
+fx-oswald-sports|Oswald|Open Sans|Roboto Mono|athletic, compressed|sports, fitness, scoreboard, league, tickets, condensed, uppercase|sports leagues and gyms|keep headings uppercase with slight letter spacing
+fx-anton-gaming|Anton|Barlow|Azeret Mono|aggressive, tall|gaming, esports, poster, hero, loud, tournament, streaming|esports and gaming launches|Anton has one weight so avoid below 28px
+fx-barlow-condensed-news|Barlow Condensed|Barlow|Overpass Mono|rugged, practical|news, signage, transit, dashboard, condensed, highway, data|transit, news tickers, signage|one superfamily with several widths keeps the look cohesive
+fx-epilogue-grotesque|Epilogue|Hanken Grotesk|Martian Mono|contemporary, sharp|grotesque, studio, agency, variable, tech, architecture, bold|studios and tech brands|Epilogue is variable so use 800 weight for hero lines
+fx-figtree-wellness|Figtree|Figtree|DM Mono|calm, friendly|wellness, health, meditation, onboarding, app, soft, clean|wellness and health apps|load 400, 500 and 700 only for a light page
+fx-lexend-kids|Lexend|Lexend|Fira Mono|clear, readable|kids, education, reading, accessibility, learning, schools, dyslexia|education and reading tools|design for readability so use 18px body with open spacing
+fx-crimson-legal|Crimson Pro|Libre Franklin|Source Code Pro|dignified, precise|legal, law firm, contracts, finance, advisory, formal, trust|law firms and advisors|set body in Libre Franklin 400 at 16px or more
+fx-garamond-architecture|EB Garamond|Jost|Inconsolata|refined, spare|architecture, interiors, gallery, design studio, minimal, classic, portfolio|architects and interior studios|use EB Garamond italics sparingly for captions
+fx-red-hat-fintech|Red Hat Display|Red Hat Text|Red Hat Mono|assured, modern|fintech, banking, saas, enterprise, open source, product, trust|fintech and enterprise sites|full family shares one design so mixing is safe
+fx-literata-reading|Literata|Atkinson Hyperlegible|Noto Sans Mono|bookish, legible|ebook, reading, newsletter, essays, accessibility, long form, library|reading apps and libraries|designed for screens so use 18px at 1.6 leading
+fx-quicksand-rounded|Quicksand|Mulish|Fira Mono|gentle, rounded|rounded, kids, spa, cosmetics, lifestyle, soft, playful|lifestyle and kids brands|Quicksand is thin at 300 so prefer 500 to 700
+fx-marcellus-luxury|Marcellus|Lato|Inconsolata|classical, polished|luxury, hotel, jewelry, perfume, fine dining, flared, inscriptional|hotels and fine dining|one weight heading so use large size and wide tracking
+fx-big-shoulders-sports|Big Shoulders Display|Barlow Semi Condensed|Overpass Mono|industrial, muscular|sports, chicago, signage, industrial, stats, fitness, poster|sports stats and industrial brands|variable weight so use 800 to 900 on headings
+fx-noto-arabic|Noto Sans Arabic|Noto Sans Arabic|Noto Sans Mono|neutral, modern|arabic, rtl, saas, dashboard, mena, ui, cross-platform|Arabic dashboards and apps|set dir rtl and use line-height 1.7 for body
+fx-cairo-tajawal|Cairo|Tajawal|Roboto Mono|friendly, bold|arabic, rtl, ecommerce, marketing, mena, startup, landing|Arabic marketing and ecommerce|Cairo suits headings at 700 and Tajawal body at 400
+fx-almarai-arabic|Almarai|Almarai|IBM Plex Mono|clean, light|arabic, rtl, corporate, news, forms, banking, mena|Arabic corporate and news sites|only a few weights so load 400, 700 and 800
+fx-plex-arabic|IBM Plex Sans Arabic|IBM Plex Sans Arabic|IBM Plex Mono|engineered, serious|arabic, rtl, enterprise, data, b2b, government, technical|Arabic enterprise and data products|pairs with Latin Plex so bilingual layouts stay aligned
+fx-naskh-editorial|Noto Naskh Arabic|Noto Naskh Arabic|Noto Sans Mono|traditional, bookish|arabic, rtl, naskh, editorial, books, religious, reading, urdu|Arabic long reading and publishing|naskh style reads best at 18px or larger
+fx-vazirmatn-persian|Vazirmatn|Vazirmatn|Noto Sans Mono|crisp, modern|persian, farsi, arabic, rtl, iran, app, dashboard|Persian apps and websites|variable family so one request covers all weights
+fx-heebo-hebrew|Heebo|Heebo|Roboto Mono|clean, neutral|hebrew, rtl, israel, saas, startup, ecommerce, ui|Hebrew products and startups|Latin is Roboto-based so mixed text looks even
+fx-rubik-assistant-hebrew|Rubik|Assistant|DM Mono|soft, approachable|hebrew, rtl, consumer, rounded, app, marketing, friendly|Hebrew consumer apps|Rubik 600 headings and Assistant 400 body
+fx-frank-ruhl-hebrew|Frank Ruhl Libre|Assistant|Source Code Pro|literary, classic|hebrew, rtl, editorial, news, serif, publishing, culture|Hebrew news and publishing|Frank Ruhl Libre variable so use 700 to 900 on headings
+fx-noto-jp|Noto Sans JP|Noto Sans JP|Noto Sans Mono|neutral, clear|japanese, cjk, saas, corporate, ui, ecommerce, tokyo|Japanese apps and corporate sites|large font so use display swap and load 400 and 700 only
+fx-noto-serif-jp|Noto Serif JP|Noto Sans JP|Noto Sans Mono|formal, literary|japanese, cjk, mincho, editorial, culture, tea, ryokan|Japanese editorial and heritage brands|use serif for headings only and keep body in sans
+fx-zen-kaku-jp|Zen Kaku Gothic New|Zen Kaku Gothic New|JetBrains Mono|refined, calm|japanese, cjk, gothic, design, brand, lifestyle, minimal|Japanese brand and lifestyle sites|only five weights so load 400 and 700
+fx-mplus-jp|M PLUS 1p|M PLUS 1p|Fira Code|friendly, compact|japanese, cjk, app, games, casual, rounded, product|Japanese casual apps and games|seven weights so choose two to keep payloads small
+fx-noto-kr|Noto Sans KR|Noto Sans KR|Noto Sans Mono|neutral, dependable|korean, cjk, hangul, saas, ui, ecommerce, seoul|Korean products and apps|use display swap and word-break keep-all for Hangul
+fx-gothic-a1-kr|Gothic A1|Gothic A1|Roboto Mono|clean, contemporary|korean, cjk, hangul, marketing, startup, media, app|Korean marketing and media sites|nine weights so load only 400 and 700
+fx-nanum-gothic-kr|Nanum Gothic|Nanum Gothic|Ubuntu Mono|plain, readable|korean, cjk, hangul, forms, government, portal, docs|Korean portals and forms|only 400, 700 and 800 exist so design within them
+fx-noto-serif-sc|Noto Serif SC|Noto Sans SC|Noto Sans Mono|cultured, formal|chinese, simplified, cjk, editorial, brand, culture, tea|Simplified Chinese editorial sites|serif headings only and sans body at 16px or more
+fx-noto-tc|Noto Sans TC|Noto Sans TC|Noto Sans Mono|neutral, reliable|chinese, traditional, cjk, taiwan, hong kong, saas, ecommerce|Traditional Chinese products|subset by unicode-range via Google Fonts to cut size
+fx-hind-mukta-hindi|Mukta|Hind|Noto Sans Mono|warm, open|hindi, devanagari, india, marathi, news, ecommerce, app|Hindi and Marathi apps and news|Devanagari needs line-height 1.6 or more to avoid clipping
+fx-prompt-sarabun-thai|Prompt|Sarabun|Noto Sans Mono|modern, official|thai, bangkok, ecommerce, government, app, marketing, forms|Thai ecommerce and public services|Prompt 600 headings with Sarabun 400 body at 16px
+fx-golos-cyrillic|Golos Text|Golos Text|JetBrains Mono|neutral, modern|cyrillic, russian, ukrainian, bulgarian, saas, ui, dashboard|Russian and Ukrainian products|variable family with Latin and Cyrillic so mixed text matches
+fx-be-vietnam-pro|Be Vietnam Pro|Be Vietnam Pro|Fira Code|friendly, versatile|vietnamese, latin-extended, startup, app, marketing, ecommerce, ui|Vietnamese apps and ecommerce|designed with stacked diacritics in mind so keep leading near 1.5

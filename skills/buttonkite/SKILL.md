@@ -24,7 +24,7 @@ Preserve the requested stack, entry point, existing contracts, and keyboard flow
 | Focused CSS or responsive fix | [CSS layout](references/css-layout-and-styling.md) |
 | Document structure, native forms, or navigation | [Semantic HTML](references/semantic-html.md) |
 | DOM events, fetch, or vanilla JS behavior | [Vanilla JavaScript](references/vanilla-javascript.md) |
-| Visual design or refinement | [Visual direction](references/visual-direction.md) |
+| Visual design or refinement | First run `node scripts/search.mjs "<product and mood>" --design-system` (80 styles, 200 product rules, 150 palettes, 71 font pairs stay on disk; about 500 tokens come back). Then [Visual direction](references/visual-direction.md) |
 | Tokens, themes, or visual-system consistency | [UI and design systems](references/ui-and-design-systems.md) |
 | Component APIs | [Component architecture](references/component-architecture.md) |
 | React implementation or typing | [React and TypeScript](references/react-and-typescript.md) |
@@ -35,6 +35,12 @@ Preserve the requested stack, entry point, existing contracts, and keyboard flow
 | Browser performance beyond React | [Performance](references/performance.md) |
 | Explicit test planning or blocked verification | [Verification](references/verification.md) |
 
+## Look up, don't recall
+
+Query the local data instead of guessing: `node scripts/search.mjs "<topic>" --domain ux|stack|react|chart|motion|icon` (120 UX rules, 150 stack notes for Tailwind, Next.js, React, Vue, Svelte, Astro, Angular, shadcn, plain CSS and Nuxt, 60 React performance rules, 25 charts, 20 motion patterns, 40 icon metaphors). Each answer is a few lines.
+
 ## Verify the result
+
+`node scripts/lint-html.mjs <file>` checks static markup and CSS in seconds. `node scripts/check-page.mjs <url or file>` adds browser evidence (overflow at 320, 768 and 1280, tap targets, focus, console errors) but needs Playwright; if it is missing, ask the user and report the page as source-checked only.
 
 Run the relevant checks at the requested entry point. When rendering is available, exercise the changed flow at meaningful sizes and verify the result the user sees, such as the count of visible rows after filtering. Distinguish source, simulation, and browser evidence.

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinPay | Banking infrastructure for institutions</title>
+<style>
+/* Tokens from: search.mjs "banking software for institutions" --css (Swiss Minimal + Fintech Navy) */
+:root{--bg:#F7F9FC;--fg:#0A1F44;--muted:#475A7A;--primary:#0B5FFF;--on-primary:#FFFFFF;--accent:#00A878;--border:#CBD5E6}
+@media (prefers-color-scheme:dark){:root{--bg:#06142E;--fg:#E6ECF7;--muted:#A7B0BF;--primary:#5B9BFF;--on-primary:#06142E;--accent:#00A878;--border:#2E3B52}}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:68rem;margin:0 auto;padding:clamp(1.5rem,5vw,4rem) 1rem}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:0 0 1rem;letter-spacing:-.02em}
+p{max-width:60ch;color:var(--muted)}
+.btn{display:inline-block;background:var(--primary);color:var(--on-primary);padding:.75rem 1.5rem;border-radius:4px;text-decoration:none;font-weight:600;min-height:44px}
+.btn:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin:3rem 0}
+.card{border:1px solid var(--border);padding:1.25rem;border-radius:4px}
+.card h2{font-size:1.125rem;margin:0 0 .5rem}
+label{display:block;font-weight:600;margin-bottom:.25rem}
+input{width:min(100%,24rem);padding:.75rem;border:1px solid var(--muted);border-radius:4px;background:var(--bg);color:var(--fg);font:inherit}
+footer{border-top:1px solid var(--border);margin-top:3rem;padding-top:1rem;font-size:.875rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.btn{transition:background-color .15s ease-out}
+</style>
+</head>
+<body>
+<main>
+<h1>Core banking that auditors can read</h1>
+<p>Ledgers, payments and reporting for regulated institutions, with a full audit trail and named reference banks.</p>
+<a class="btn" href="#contact">Book a technical demo</a>
+<section class="grid" aria-label="Capabilities">
+<article class="card"><h2>Audit trail</h2><p>Every posting is immutable and exportable.</p></article>
+<article class="card"><h2>Compliance</h2><p>Certifications and regulator contacts listed up front.</p></article>
+<article class="card"><h2>Integrations</h2><p>Open APIs for cards, payments and KYC providers.</p></article>
+</section>
+<form id="contact">
+<label for="email">Work email</label>
+<input id="email" type="email" autocomplete="email" required>
+<p><button class="btn" type="submit" style="border:0">Request a call</button></p>
+</form>
+<footer>Rates, fees and limits are published in the pricing sheet. Security certifications are available on request.</footer>
+</main>
+</body>
+</html>

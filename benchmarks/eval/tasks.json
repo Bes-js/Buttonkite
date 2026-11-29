@@ -1,0 +1,38 @@
+[
+  {
+    "id": "landing-invoicing",
+    "prompt": "Build a single-file, offline HTML and CSS landing page for an invoicing app for freelancers. Include a hero, three features, pricing with three plans, one testimonial, and a footer. It must work at 320px and 1280px wide.",
+    "requires": [
+      { "id": "hero-heading", "label": "one h1 with text", "test": "<h1[^>]*>\\s*[^<\\s]" },
+      { "id": "cta", "label": "a call-to-action link or button", "test": "<(a|button)[^>]*>[^<]*(start|try|get|sign|create|book)[^<]*<" },
+      { "id": "pricing", "label": "three pricing plans", "test": "(?:plan|tier|pricing)[\\s\\S]*(?:plan|tier|pricing)[\\s\\S]*(?:plan|tier|pricing)" },
+      { "id": "proof", "label": "testimonial or proof", "test": "<blockquote|testimonial|“|\\u201c" },
+      { "id": "footer", "label": "a footer", "test": "<footer" },
+      { "id": "no-external", "label": "no external resources", "test": "^(?![\\s\\S]*(?:src|href)=[\"']https?://(?!#))(?![\\s\\S]*@import)[\\s\\S]*$" }
+    ]
+  },
+  {
+    "id": "dashboard-ops",
+    "prompt": "Build a single-file HTML and CSS operations dashboard showing 12 service incidents in a table with a status filter, a severity summary, and a detail panel for the selected row. Status must be understandable without color. Must work at 320px.",
+    "requires": [
+      { "id": "table", "label": "a real table with header cells", "test": "<table[\\s\\S]*<th" },
+      { "id": "scope", "label": "header cells with scope or column headers", "test": "<th[^>]*scope|<thead" },
+      { "id": "status-text", "label": "status shown as text", "test": "(?:resolved|investigating|open|degraded|outage|monitoring)" },
+      { "id": "filter", "label": "a status filter control", "test": "<select|type=[\"']radio|role=[\"']tablist|<fieldset" },
+      { "id": "detail", "label": "a detail region", "test": "aria-live|role=[\"']region|<aside|<details" },
+      { "id": "scroll-table", "label": "table survives narrow screens", "test": "overflow-x\\s*:\\s*(auto|scroll)|display\\s*:\\s*block" }
+    ]
+  },
+  {
+    "id": "checkout-form",
+    "prompt": "Build a single-file HTML and CSS checkout form (name, email, address, card details, delivery option) with inline validation messages and a clear failure state when payment is declined. Keyboard and screen-reader friendly, usable at 320px.",
+    "requires": [
+      { "id": "labels", "label": "labels tied to fields", "test": "<label[^>]*for=|<label[^>]*>[\\s\\S]*?<input" },
+      { "id": "autocomplete", "label": "autocomplete attributes", "test": "autocomplete=" },
+      { "id": "error-link", "label": "errors linked to fields", "test": "aria-describedby" },
+      { "id": "error-announce", "label": "errors announced", "test": "role=[\"']alert|aria-live" },
+      { "id": "fieldset", "label": "grouped delivery options", "test": "<fieldset[\\s\\S]*<legend" },
+      { "id": "email-type", "label": "email input type", "test": "type=[\"']email" }
+    ]
+  }
+]

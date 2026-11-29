@@ -1,12 +1,13 @@
 import { createHash } from 'node:crypto';
-import { cpSync, existsSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { inventory } from './inventory.mjs';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 const skill = 'skills/buttonkite';
 const pluginManifests = ['.claude-plugin/plugin.json', '.codex-plugin/plugin.json', '.cursor-plugin/plugin.json'];
-const hostFiles = [...pluginManifests, '.claude-plugin/marketplace.json', '.agents/plugins/marketplace.json', 'README.md', 'agents', 'commands', skill];
+const hostFiles = [...pluginManifests, '.claude-plugin/marketplace.json', '.agents/plugins/marketplace.json', 'README.md', 'docs/install.md', 'agents', 'commands', skill];
 const read = (path) => readFileSync(join(root, path), 'utf8');
 const readJson = (path) => JSON.parse(read(path));
 const packageInfo = readJson('package.json');
@@ -113,16 +114,6 @@ export function check() {
   requireCondition(codexEntry.name === name && codexEntry.source.source === 'local' && codexEntry.source.path === './', 'Invalid Codex marketplace entry');
   requireCondition(read(`${skill}/agents/openai.yaml`).includes(`$${name}`), 'Codex skill picker must name the skill');
   return { name, version: packageInfo.version, author, references: references.length, workflows: Object.keys(workflows).length };
-}
-
-function inventory(directory, current = directory) {
-  return readdirSync(current).sort().flatMap((name) => {
-    const path = join(current, name);
-    const entry = lstatSync(path);
-    if (entry.isDirectory()) return inventory(directory, path);
-    requireCondition(entry.isFile(), `Unexpected release entry ${path}`);
-    return [{ path: relative(directory, path).split(sep).join('/'), sha256: createHash('sha256').update(readFileSync(path)).digest('hex') }];
-  });
 }
 
 export function buildRelease(destination = join(root, 'dist')) {

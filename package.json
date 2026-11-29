@@ -1,17 +1,36 @@
 {
   "name": "buttonkite",
-  "version": "3.3.0",
-  "private": true,
+  "version": "1.0.0",
   "type": "module",
   "description": "Design, build, review, and profile production frontend interfaces.",
-  "author": { "name": "Bes-js", "url": "https://github.com/Bes-js" },
-  "engines": { "node": ">=20" },
+  "author": {
+    "name": "Bes-js",
+    "url": "https://github.com/Bes-js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "buttonkite": "./bin/buttonkite.mjs"
+  },
+  "files": [
+    "bin/buttonkite.mjs",
+    "engine/inventory.mjs",
+    "skills/buttonkite/",
+    "docs/install.md"
+  ],
   "scripts": {
     "generate": "node engine/cli.mjs generate",
     "check": "node engine/cli.mjs check",
     "plan": "node engine/cli.mjs plan",
-    "test": "node --test tests/engine.test.mjs tests/contrast.test.mjs",
+    "test": "node --test tests/engine.test.mjs tests/contrast.test.mjs tests/installer.test.mjs tests/data.test.mjs tests/eval.test.mjs",
+    "eval": "node benchmarks/eval/score.mjs",
     "benchmark": "node benchmarks/chat-session/contract.mjs",
     "build": "node deploy/build.mjs"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bes-js/buttonkite.git"
+  },
+  "license": "MIT"
 }

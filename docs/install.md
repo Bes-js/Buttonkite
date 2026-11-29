@@ -2,6 +2,10 @@
 
 Bir projede portable skill veya native plugin yolunu seç. Her ikisini aynı anda eklemek aynı skill’in iki kez listelenmesine yol açabilir.
 
+## Portable skill CLI
+
+Node.js 20+ gerekir. `buttonkite init --ai codex`, skill’i geçerli projenin `.agents/skills/buttonkite/` dizinine kurar. `--project /path/to/project` başka bir proje seçer, `--global` kullanıcı kapsamını seçer ve `--dry-run` hedefi yazmadan gösterir. `--ai all` ortak dizinleri tekilleştirir. `buttonkite update --ai codex` yeni CLI paketinde yer alan skill dosyalarını aynı kuruluma uygular. Manuel veya değiştirilmiş bir kurulum bulunduğunda CLI onu korur. Paket ve kaynak komutları [README.md](../README.md) içinde yer alır.
+
 ## Claude Code
 
 ```sh
@@ -12,7 +16,16 @@ claude --plugin-dir /absolute/path/to/plugin
 
 ## Codex
 
-Portable kurulum için skill klasörünü hedef projenin `.agents/skills/` dizinine kopyala. `$buttonkite` ile çağır. Uzman profilleri için kaynak `.codex/agents/` veya release içindeki `codex-project/.codex/agents/` dosyalarını aynı konuma ekle. Native plugin için bu projedeki yerel katalog örneğini kullan. `source.path` değerini plugin köküne göre değil, hedef katalog projesinin köküne göre çözümle. [Codex plugin paketleme ve yerel kataloglar](https://developers.openai.com/plugins/build/plugins) · [Codex uzman agent profilleri](https://learn.chatgpt.com/docs/agent-configuration/subagents)
+Portable kurulum için `buttonkite init --ai codex` çalıştır veya skill klasörünü hedef projenin `.agents/skills/` dizinine kopyala. `$buttonkite` ile çağır. Uzman profilleri için kaynak `.codex/agents/` veya release içindeki `codex-project/.codex/agents/` dosyalarını aynı konuma ekle.
+
+Native plugin için kaynak checkout’u veya release içindeki `plugin/` dizinini katalog olarak ekle:
+
+```sh
+codex plugin marketplace add /absolute/path/to/plugin
+codex plugin add buttonkite@buttonkite-local
+```
+
+Yerel bir kataloğu başka bir projeye taşırsan `source.path` değerini katalog projesinin köküne göre belirt. [Codex plugin paketleme ve yerel kataloglar](https://developers.openai.com/plugins/build/plugins) · [Codex uzman agent profilleri](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 
 ## Cursor
 
