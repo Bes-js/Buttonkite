@@ -1,9 +1,9 @@
 ---
-name: frontend-engineering
+name: bobbin
 description: Design, build, refactor, debug, or review web frontends. Use for new screens and existing UI, UI/UX and visual direction, responsive layouts, design tokens and theming, component APIs and forms, client, URL and server state, async and streaming interactions, accessibility, animation, React and TypeScript, browser profiling, and frontend performance. Use for backend or infrastructure tasks when the request also changes frontend behavior.
 ---
 
-# Frontend Engineering
+# Bobbin
 
 ## Choose the workflow
 

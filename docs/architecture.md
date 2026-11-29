@@ -1,10 +1,10 @@
 # Mimari ve geliştirme
 
-`skills/frontend-engineering/` portable skill’in tek kaynak dizinidir. `SKILL.md` görevin kapsamını belirler. Referanslar konuya göre okunur. Eklenti, build ve benchmark dosyaları bu çalışma akışının dışında kalır.
+`skills/bobbin/` portable skill’in tek kaynak dizinidir. `SKILL.md` görevin kapsamını belirler. Referanslar konuya göre okunur. Eklenti, build ve benchmark dosyaları bu çalışma akışının dışında kalır.
 
 | Dizin | Sorumluluk |
 | --- | --- |
-| `skills/frontend-engineering/` | Ortak giriş dosyası, on teknik referans ve Codex skill arayüzü bilgileri |
+| `skills/bobbin/` | Ortak giriş dosyası, on teknik referans ve Codex skill arayüzü bilgileri |
 | `.blocks/` | Tasarım, geliştirme, inceleme ve performans iş akışlarının kaynak tanımları |
 | `agents/` | Claude Code ve Cursor için UI/UX, state ve performans inceleyicileri |
 | `.codex/agents/` | Ortak agent profillerinden üretilen Codex TOML dosyaları |
@@ -18,7 +18,7 @@
 
 ## Değişiklik yapma
 
-Node.js 20 veya üzeri build ve benchmark çalıştırmak için yeterli. İş akışını `.blocks/workflows.json`, agent uzmanlığını `agents/`, frontend kurallarını `skills/frontend-engineering/` altında düzenle. Ardından kaynak ile çıktının eşleştiğini doğrula.
+Node.js 20 veya üzeri build ve benchmark çalıştırmak için yeterli. İş akışını `.blocks/workflows.json`, agent uzmanlığını `agents/`, frontend kurallarını `skills/bobbin/` altında düzenle. Ardından kaynak ile çıktının eşleştiğini doğrula.
 
 ```sh
 npm run generate

@@ -1,10 +1,10 @@
 {
-  "name": "frontend-engineering-local",
-  "description": "Frontend Engineering for local development and evaluation.",
+  "name": "bobbin-local",
+  "description": "Bobbin for local development and evaluation.",
   "owner": { "name": "Luppux Studio" },
   "plugins": [
     {
-      "name": "frontend-engineering",
+      "name": "bobbin",
       "source": "./",
       "description": "Production frontend workflows and specialist review agents."
     }

@@ -4,7 +4,7 @@ import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
-const skill = 'skills/frontend-engineering';
+const skill = 'skills/bobbin';
 const pluginManifests = ['.claude-plugin/plugin.json', '.codex-plugin/plugin.json', '.cursor-plugin/plugin.json'];
 const hostFiles = [...pluginManifests, '.claude-plugin/marketplace.json', '.agents/plugins/marketplace.json', 'README.md', 'agents', 'commands', skill];
 const read = (path) => readFileSync(join(root, path), 'utf8');
@@ -56,7 +56,7 @@ function generatedFiles() {
     const links = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' }).format(references);
     sections.push(`## ${title(mode)}\n\n${description}\n\n${steps}\n\nStart with ${links}.`);
     const name = `frontend-${mode}`;
-    files.set(`commands/${name}.md`, `---\nname: ${name}\ndescription: ${description}\n---\n\nUse the [frontend-engineering skill](../${skill}/SKILL.md) bundled with this plugin. Apply the ${mode} workflow to the request accompanying this command.\n\n${steps}\n`);
+    files.set(`commands/${name}.md`, `---\nname: ${name}\ndescription: ${description}\n---\n\nUse the [bobbin skill](../${skill}/SKILL.md) bundled with this plugin. Apply the ${mode} workflow to the request accompanying this command.\n\n${steps}\n`);
   }
   files.set(`${skill}/references/workflows.md`, `# Workflows\n\nUse the scope that matches the request and load only the references needed for the change.\n\n${sections.join('\n\n')}\n`);
   for (const file of readdirSync(join(root, 'agents')).filter((name) => name.endsWith('.md')).sort()) {

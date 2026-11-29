@@ -1,6 +1,6 @@
 {
-  "name": "frontend-engineering",
-  "displayName": "Frontend Engineering",
+  "name": "bobbin",
+  "displayName": "Bobbin",
   "version": "2.0.0",
   "description": "Production frontend design, implementation, review, and browser performance.",
   "skills": "./skills/",

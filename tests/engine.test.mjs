@@ -7,7 +7,7 @@ import test from 'node:test';
 import { buildRelease, check, root, workflowPlan } from '../engine/project.mjs';
 
 test('source and generated files agree', () => {
-  assert.equal(check().name, 'frontend-engineering');
+  assert.equal(check().name, 'bobbin');
 });
 
 test('workflow routing includes action-specific guidance', () => {
@@ -18,7 +18,7 @@ test('workflow routing includes action-specific guidance', () => {
 });
 
 test('release is deterministic, deployable, and checked for tampering', () => {
-  const target = mkdtempSync(join(tmpdir(), 'frontend-engineering-test-'));
+  const target = mkdtempSync(join(tmpdir(), 'bobbin-test-'));
   try {
     const release = buildRelease(target);
     assert.equal(buildRelease(target), release);
@@ -27,10 +27,10 @@ test('release is deterministic, deployable, and checked for tampering', () => {
       const digest = createHash('sha256').update(readFileSync(join(release, file.path))).digest('hex');
       assert.equal(digest, file.sha256);
     }
-    const prefix = 'skills/frontend-engineering/SKILL.md';
+    const prefix = 'skills/bobbin/SKILL.md';
     const original = readFileSync(join(root, prefix));
     assert.deepEqual(readFileSync(join(release, 'plugin', prefix)), original);
-    const portable = join(release, 'portable/frontend-engineering/SKILL.md');
+    const portable = join(release, 'portable/bobbin/SKILL.md');
     assert.deepEqual(readFileSync(portable), original);
     assert.ok(manifest.files.some((file) => file.path === 'plugin/.claude-plugin/plugin.json'));
     assert.ok(manifest.files.some((file) => file.path === 'plugin/.codex-plugin/plugin.json'));

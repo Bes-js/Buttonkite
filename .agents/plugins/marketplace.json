@@ -1,9 +1,9 @@
 {
-  "name": "frontend-engineering-local",
-  "interface": { "displayName": "Frontend Engineering Local" },
+  "name": "bobbin-local",
+  "interface": { "displayName": "Bobbin Local" },
   "plugins": [
     {
-      "name": "frontend-engineering",
+      "name": "bobbin",
       "source": { "source": "local", "path": "./" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
