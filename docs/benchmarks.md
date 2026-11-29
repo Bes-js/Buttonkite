@@ -1,64 +1,66 @@
-# Benchmark çalıştırma ve yorumlama
+# Running and reading the benchmarks
+
+Note: the project used to be called ~~Bobbin~~ Buttonkite. Results labeled "Bobbin" below belong to earlier versions of this project, not to a separate skill.
 
 ## Streaming state
 
-`benchmarks/chat-session/` altında görev metni, hata içeren başlangıç dosyası ve Node sözleşme testi bulunur. Her koşul için başlangıç dosyasının temiz bir kopyasını kullan. Önce agent’ı kendi görevinde çalıştır, ardından aday dosyayı değerlendir.
+`benchmarks/chat-session/` contains the task text, a buggy starter file, and a Node contract test. Use a clean copy of the starter file for every condition. Run the agent on its task first, then score the candidate file.
 
 ```sh
 npm run benchmark -- /absolute/path/to/chat-session.mjs
 ```
 
-2.0.0 geliştirmesi sırasında aynı görev iki ayrı agent oturumunda önceki ve yeni skill ile çalıştırıldı. Kullanıcı akışı ve transport sözleşmesi aynıydı. Harici test koşucusu iki çıktıyı da aynı dokuz kontrolle değerlendirdi.
+During 2.0.0 development the same task was run in two separate agent sessions, one with the previous skill and one with the new skill. The user flow and the transport contract were identical. An external test runner scored both outputs with the same nine checks.
 
-| Çıktı | Geçen kontrol |
+| Output | Checks passed |
 | --- | --- |
-| Hata içeren başlangıç kodu | 2/9 |
-| Önceki skill ile üretilen çözüm | 9/9 |
-| 2.0.0 ile üretilen çözüm | 9/9 |
+| Buggy starter code | 2/9 |
+| Solution produced with the previous skill | 9/9 |
+| Solution produced with 2.0.0 | 9/9 |
 
-Kontroller farklı konuşmaların taslaklarını, eski callback’leri, Stop sonrası yeniden başlatmayı ve senkron callback sıralamasını kapsar.
+The checks cover drafts of different conversations, stale callbacks, restarting after Stop, and the order of synchronous callbacks.
 
-## Arayüz denetimi
+## Interface audit
 
-`benchmarks/interface-audit/` içindeki ayarlar ekranı Bobbin 2.0.0, Vercel Web Design Guidelines ve Buttonkite 3.0.0 ile ayrı oturumlarda incelendi. Her biri aynı 11 kusuru tespit etti. Bunlara dar ekranda taşma, yakınlaştırma kısıtı, klavye odağı, erişilemeyen tema seçimi, gizli odak durağı, gerçek kayıt eksikliği ve yarışan kayıt yanıtları dahil.
+The settings screen in `benchmarks/interface-audit/` was reviewed in separate sessions with ~~Bobbin~~ Buttonkite 2.0.0 (the project's former name), Vercel Web Design Guidelines, and Buttonkite 3.0.0. Each found the same 11 defects, including narrow-screen overflow, a zoom restriction, keyboard focus, an unreachable theme choice, a hidden focus stop, missing real saving, and racing save responses.
 
-Buttonkite düşük kontrastı iki ayrı metin rolü için 2,539:1 ve 3,678:1 olarak ölçtü. Bu değerler paket içindeki kontrast aracıyla doğrulandı. Yanıt sırasının bozulmasını gecikmeler üzerinden tekrar edilebilir biçimde tarif etti ve hem sunucu yazma sırasını hem de ekrandaki bildirimi ele aldı. Bu senaryo kaynak kodu üzerinden incelendi.
+Buttonkite measured low contrast for two separate text roles at 2.539:1 and 3.678:1. The bundled contrast tool confirmed these values. It also described the response-order corruption in a repeatable way through delays, and covered both the server write order and the on-screen notification. This scenario was reviewed through the source code.
 
-## Buttonkite 3.2.0 karşılaştırması
+## Buttonkite 3.2.0 comparison
 
-İki yeni görev için önce ölçütler tanımlandı. Her koşul ayrı bir agent oturumunda aynı görev ve aynı dosyayla çalıştırıldı. Sadece seçilen skill değişti. Çıktılar kaynak konumu, etkisi, düzeltmesi ve doğrulama önerisi üzerinden puanlandı.
+The criteria for two new tasks were defined first. Each condition ran in a separate agent session with the same task and the same file. Only the selected skill changed. Outputs were scored on source location, impact, fix, and verification advice.
 
-| Senaryo | Buttonkite 3.1.0 | İlgili Vercel skill’i | Buttonkite 3.2.0 |
+| Scenario | Buttonkite 3.1.0 | Related Vercel skill | Buttonkite 3.2.0 |
 | --- | --- | --- | --- |
-| Vardiya devri arayüz denetimi | 11/11 | Web Design Guidelines 11/11 | **11/11** |
-| Next.js dashboard performans incelemesi | 10/10 | React Best Practices 10/10 | **10/10** |
+| Shift-handover interface audit | 11/11 | Web Design Guidelines 11/11 | **11/11** |
+| Next.js dashboard performance review | 10/10 | React Best Practices 10/10 | **10/10** |
 
-Vardiya devri görevinde yerleşik `details`, etiketli arama, görünür odak ve kayıt bildirim alanı geçerli kontroller olarak bırakıldı. Buttonkite 3.2.0 saklama alanı engellendiğinde kurulumun durabileceğini, başarısız kayıtta taslağın kaybolduğunu, arama yanıtlarının sırasının bozulabileceğini ve silinen bir tetikleyiciye dönmeye çalışmak yerine odağın yaşayan bir kontrole taşınması gerektiğini belirtti. [Denetim görevi ve ölçütleri](../benchmarks/interface-audit/advanced-brief.md)
+In the shift-handover task, the native `details` element, the labeled search, the visible focus, and the save-status region were left in as valid checks. Buttonkite 3.2.0 pointed out that setup can stop when storage is blocked, that a failed save loses the draft, that search responses can arrive out of order, and that focus should move to a live control instead of trying to return to a deleted trigger. [Audit task and criteria](../benchmarks/interface-audit/advanced-brief.md)
 
-React görevinde üç koşul da bağımsız isteklerin sırasını, Suspense sınırını, grafik paketini, istemciye gönderilen alanları, görüntüleyiciye özel cache’i, liste filtrelemesini, eskimiş arama yanıtlarını ve kararlı satır kimliğini kapsadı. 3.2.0 ayrıca yalnızca grafik için gereken saat dilimi verisini dashboard kabuğunun kritik yolundan çıkarmayı ve uzun senkron aramayı yeniden render maliyetinden ayrı ölçmeyi önerdi. [React görevi ve ölçütleri](../benchmarks/react-performance/brief.md)
+In the React task all three conditions covered the order of independent requests, the Suspense boundary, the chart bundle, the fields sent to the client, viewer-specific caching, list filtering, stale search responses, and stable row identity. 3.2.0 also suggested taking the time-zone data needed only by the chart off the dashboard shell's critical path, and measuring a long synchronous search separately from re-render cost. [React task and criteria](../benchmarks/react-performance/brief.md)
 
-Puanlar senaryo başına tek kaynak incelemesinden geliyor. Fixture’daki süreler ve boyutlar görev girdileridir. Tarayıcı hızı ve gerçek klavye davranışı için çalışma zamanı ölçümü gerekir.
+Scores come from a single source review per scenario. The times and sizes in the fixtures are task inputs. Browser speed and real keyboard behavior need runtime measurement.
 
-## Buttonkite 3.3.0 bağlam ve regresyon kontrolü
+## Buttonkite 3.3.0 context and regression check
 
-GPT-6 Luna `medium` ile yapılan 3.2.0 CLI koşusunda Buttonkite, arayüz denetiminde 7/11 ve React incelemesinde 9/10 aldı. Aynı koşuda Vercel araçları sırasıyla 6/11 ve 6/10 aldı. Buttonkite denetim ve HTML üretiminde sekizer ek rehber açtı. Bu iki görevde CLI girdi token sayaçları ilgili rakibin %55 ve %101,5 üzerindeydi. React incelemesinde %31,9 altındaydı. Bu sayaçlar önbellekten gelen girdileri de içerir.
+In a 3.2.0 CLI run with GPT-6 Luna at `medium` effort, Buttonkite scored 7/11 on the interface audit and 9/10 on the React review. The Vercel tools scored 6/11 and 6/10 in the same run. Buttonkite opened eight extra guides on the audit and on HTML generation. On those two tasks its CLI input-token counters were 55% and 101.5% above the related competitor, and 31.9% below on the React review. These counters include cached input.
 
-3.3.0 görev başına bir başlangıç rehberi seçiyor. Arayüz denetiminde form düğmesi türü, bekleyen kayıt sırasında yeniden gönderim, modal sonrasındaki odak ve otomatik hareket için ayrı kanıt aranıyor. React incelemesinde uzun senkron arama saptandığında girişten ayrılacak ilk adım somut olarak seçiliyor. Tek dosyalık HTML rehberi filtrelenen kartlarda CSS gizleme kuralını, görünür sonuç sayısını ve kısa durum bildirimini kapsıyor.
+3.3.0 picks one starting guide per task. In the interface audit it looks for separate evidence of form button type, resubmission during a pending save, focus after a modal, and automatic motion. In the React review, when a long synchronous search is detected, it picks the first step to take away from the input concretely. The single-file HTML guide covers the CSS hiding rule on filtered cards, the visible result count, and a short status announcement.
 
-Bağımsız 3.3.0 kontrolünde denetim 11/11, React incelemesi 10/10 aldı. Her biri bir ek rehber açtı. Bu sonuçlar farklı yürütme koşullarından gelir. Token ve süre karşılaştırması için aynı Codex CLI model ayarlarıyla yeni bir koşu gerekir.
+An independent 3.3.0 check scored 11/11 on the audit and 10/10 on the React review, each opening one extra guide. These results come from different execution conditions. A token and time comparison needs a new run with the same Codex CLI model settings.
 
-Yeni HTML çıktısında filtrelenen satırların `display: grid` tanımını geçersiz kılan `.session[hidden]` kuralı kaynakta doğrulandı. Önceki Luna koşusunun iki HTML çıktısında da bu kural eksikti. Yeni örnek tek dosyaydı, durum bölgesi filtre sonucunu bildiriyordu ve simüle edilmiş DOM’da Tümü → Cuma → Cumartesi → Tümü sayıları 3 → 1 → 2 → 3 çıktı. Bu kontrol kaynak ve JavaScript düzeyindedir. Tarayıcıda hesaplanan stil ve gerçek klavye etkileşimi henüz ölçülmedi.
+In the new HTML output, a `.session[hidden]` rule that overrides the `display: grid` definition of filtered rows was verified in the source. Both HTML outputs of the earlier Luna run lacked this rule. The new example was a single file, its status region announced the filter result, and in the simulated DOM the counts for Everything → Friday → Saturday → Everything came out 3 → 1 → 2 → 3. This check is at the source and JavaScript level. Browser-computed styles and real keyboard interaction have not been measured yet.
 
-## Tasarım brief’leri
+## Design briefs
 
-`benchmarks/design/workspace-brief.md` 18 kayıtlı bir tamir atölyesinin masaüstü ve 320 px düzenini kapsar. Bobbin, Anthropic Frontend Design ve Buttonkite aynı brief’le denendi. Üçü de atölyenin fiziksel malzemelerinden görsel yön çıkardı ve dar ekran için ayrı akış tanımladı.
+`benchmarks/design/workspace-brief.md` covers the desktop and 320 px layout of a repair workshop with 18 records. ~~Bobbin~~ Buttonkite 2.0.0 (the project's former name), Anthropic Frontend Design, and the current Buttonkite were tried on the same brief. All three drew a visual direction from the workshop's physical materials and defined a separate flow for narrow screens.
 
-İlk Buttonkite çıktısı, ağ kesintisi sırasında yerelde yazılan taslağı sunucuya kaydedilmiş durumdan ayırdı. Kayıt başka yerde değişmişse yeniden bağlanınca taslağı koruyup inceleme önerdi. Anthropic çıktısı renk, yazı tipi ve masaüstü ölçüsü açısından daha somuttu. Bunun üzerine Buttonkite’ın tasarım referansına teslimde somut değerler verme kuralı eklendi. Yeniden denemede Buttonkite dört renk değeri, iki tipografi rolü, masaüstü sütun ölçüsü, 320 px yerleşim, odak aktarımı ve kayıt çakışması davranışı verdi.
+The first Buttonkite output separated a draft written locally during a network outage from the server-saved state. If the record had changed elsewhere, it kept the draft after reconnecting and proposed a review. The Anthropic output was more concrete on color, typeface, and desktop measures. In response, a rule to deliver concrete values was added to Buttonkite's design reference. On retry Buttonkite gave four color values, two typography roles, a desktop column measure, a 320 px layout, focus handoff, and save-conflict behavior.
 
-`benchmarks/design/brief.md` mobil sinema rezervasyonu senaryosunu ve değerlendirme ölçütlerini içerir. İlk denemede iki sürüm de mekâna özgü bir görsel yön ve tükenen seans için toparlanma akışı üretti. 2.0.0 çıktısı sunucu onaylı rezervasyon süresini ve sonucu belirsiz ödeme denemesini daha açık ele aldı. Önceki çıktı gece yarısı tarih sınırı ve yüksek zoom için daha ayrıntılıydı.
+`benchmarks/design/brief.md` contains the mobile cinema booking scenario and its evaluation criteria. In the first attempt both versions produced a venue-specific visual direction and a recovery flow for a sold-out showing. The 2.0.0 output handled the server-confirmed hold time and a payment attempt with an uncertain outcome more clearly. The earlier output was more detailed on the midnight date boundary and on high zoom.
 
-## Tek dosyalık HTML/CSS
+## Single-file HTML and CSS
 
-`benchmarks/design/plain-web-brief.md` 3.1.0 için tek dosyalık çevrimdışı sayfa görevini içerir. Bir agent oturumunda oluşturulan örnekte üç oturum doğrudan HTML’de bulunuyordu. Kaynak kontrolünde harici kaynak yolu bulunmadı. Yerel bağlantı, etiketli radyo seçimleri ve yerleşik `details` bölümü doğrulandı. JavaScript, simüle edilmiş DOM üzerinde Tümü → Cuma → Cumartesi → Tümü akışında gösterilen kartları ve durum metnini doğru güncelledi. Bu koşuda tarayıcı render’ı ve gerçek klavye etkileşimi ölçülmedi.
+`benchmarks/design/plain-web-brief.md` contains the single-file offline page task for 3.1.0. In the example produced in one agent session, three sessions were written directly in the HTML. The source check found no external resource paths. The local link, the labeled radio choices, and the native `details` section were verified. In a simulated DOM, JavaScript correctly updated the shown cards and the status text through the Everything → Friday → Saturday → Everything flow. Browser rendering and real keyboard interaction were not measured in this run.
 
-Karşılaştırma koşul başına tek bir oturuma dayanıyor. Tasarım çıktıları tasarım tarifleriydi. Görsel sonuç, token kullanımı ve tarayıcı performansı için ayrı ölçümler gerekir. Yeni bir karşılaştırmada aynı model, görev ve başlangıç koşullarını kullan. Çalışma süresi ve token maliyeti isteniyorsa onları görev doğruluğundan ayrı kaydet. [OpenAI skill değerlendirme yöntemi](https://developers.openai.com/blog/eval-skills)
+The comparison rests on a single session per condition. The design outputs were design recipes. Visual results, token use, and browser performance need separate measurements. In a new comparison, use the same model, task, and starting conditions. If run time and token cost are wanted, record them separately from task accuracy. [OpenAI's skill evaluation method](https://developers.openai.com/blog/eval-skills)

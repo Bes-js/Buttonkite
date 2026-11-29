@@ -1,6 +1,6 @@
 {
   "name": "buttonkite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Production frontend design, implementation, review, and browser performance.",
   "author": { "name": "Bes-js", "url": "https://github.com/Bes-js" },
   "skills": "./skills/",

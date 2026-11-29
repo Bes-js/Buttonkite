@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/RELEASE-V1.0.0-3d52f5?style=for-the-badge" alt="Release v1.0.0">
+  <img src="https://img.shields.io/badge/RELEASE-V1.0.1-3d52f5?style=for-the-badge" alt="Release v1.0.1">
   <img src="https://img.shields.io/badge/REFERENCES-17-7bb13c?style=for-the-badge" alt="17 references">
   <img src="https://img.shields.io/badge/UI%20STYLES-80%20SEARCHABLE-7a1f8a?style=for-the-badge" alt="80 searchable UI styles">
   <img src="https://img.shields.io/badge/REASONING%20RULES-200-3d52f5?style=for-the-badge" alt="200 reasoning rules">
@@ -36,7 +36,7 @@ Buttonkite is an agent skill for frontend work. It covers visual direction, resp
 
 It is built around one idea: **the agent should read less and verify more.** `SKILL.md` is a small router. For a scoped task the agent opens one reference, finishes that pass, and opens another only to settle a specific decision. Every finding has to cite evidence, and the agent has to say whether that evidence came from source, a simulation, or a real browser.
 
-Maintained by [Bes-js](https://github.com/Bes-js).
+Maintained by [Bes-js](https://github.com/Bes-js). Formerly named ~~Bobbin~~ Buttonkite: earlier releases and benchmark runs used the name Bobbin.
 
 ## How it works
 
@@ -372,7 +372,7 @@ npm run benchmark -- /absolute/path/to/chat-session.mjs
 
 <br>
 
-A settings screen in `benchmarks/interface-audit/` was audited with Bobbin 2.0.0 (an earlier name and iteration of this project), Vercel Web Design Guidelines, and Buttonkite 3.0.0, each in its own session. All three found the same 11 defects, including narrow-screen overflow, a zoom restriction, keyboard focus, an unreachable theme choice, a hidden focus stop, missing real saving, and racing save responses.
+A settings screen in `benchmarks/interface-audit/` was audited with ~~Bobbin~~ Buttonkite 2.0.0 (the project's former name), Vercel Web Design Guidelines, and Buttonkite 3.0.0, each in its own session. All three found the same 11 defects, including narrow-screen overflow, a zoom restriction, keyboard focus, an unreachable theme choice, a hidden focus stop, missing real saving, and racing save responses.
 
 Buttonkite also measured low contrast for two text roles at 2.539:1 and 3.678:1, confirmed with the bundled contrast tool, and described response-order corruption reproducibly through delays, covering both the server write order and the on-screen notification.
 
@@ -417,7 +417,7 @@ The new single-file HTML output also shipped the `.session[hidden]` rule that ov
 
 <br>
 
-- **Repair workshop** (`benchmarks/design/workspace-brief.md`): 18 records, desktop and 320 px layout. Bobbin (an earlier iteration of this project), Anthropic Frontend Design, and Buttonkite got the same brief. All three drew a visual direction from the workshop's physical materials and defined a separate narrow-screen flow. Buttonkite separated an offline local draft from the server-saved state and proposed review when the record changed elsewhere. Anthropic's output was more concrete on color, type, and desktop measures, so a rule was added: **deliver concrete values**. On retry Buttonkite gave four color values, two type roles, a desktop column measure, a 320 px layout, focus handoff, and save-conflict behavior.
+- **Repair workshop** (`benchmarks/design/workspace-brief.md`): 18 records, desktop and 320 px layout. ~~Bobbin~~ Buttonkite 2.0.0 (the project's former name), Anthropic Frontend Design, and the current Buttonkite got the same brief. All three drew a visual direction from the workshop's physical materials and defined a separate narrow-screen flow. Buttonkite separated an offline local draft from the server-saved state and proposed review when the record changed elsewhere. Anthropic's output was more concrete on color, type, and desktop measures, so a rule was added: **deliver concrete values**. On retry Buttonkite gave four color values, two type roles, a desktop column measure, a 320 px layout, focus handoff, and save-conflict behavior.
 - **Mobile cinema booking** (`benchmarks/design/brief.md`): both compared versions produced a venue-specific direction and a recovery flow for sold-out showings. 2.0.0 handled server-confirmed hold time and uncertain payment outcomes more clearly. The earlier version was more detailed on the midnight date boundary and high zoom.
 - **Single-file offline HTML** (`benchmarks/design/plain-web-brief.md`): three sessions written straight into the HTML, no external resource paths, a working local link, labeled radio choices, and a native `details` section. In a simulated DOM the filter cycle updated cards and status text correctly.
 
