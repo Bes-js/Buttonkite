@@ -19,3 +19,7 @@
 4. For a review, report issues by user impact with a reproducible condition, relevant code location, and actionable fix. For implementation, summarize the changes and relevant assumptions and state exactly which checks passed, failed, or could not be run.
 
 For async regression tests, control callback or response order rather than relying on timing sleeps. For visual verification, compare at the same viewport, content, theme, and playback state. Record the route, browser or device, viewport, and tested path alongside screenshots or traces when they are needed for handoff.
+
+## Check the specific claim
+
+Use existing project tooling for an interaction smoke test when it can run the actual entry point. Record at least the affected journey and the interruption changed by the patch. For example, enter a draft, attempt a save that fails, check the retained text and status, retry, and reload to confirm the durable result. For a supposed accessibility improvement, drive the native keyboard sequence through the changed control, including focus restoration after an overlay or deletion. Treat a static inference or simulated event-handler pass as evidence at that level. Inspect the rendered composition and real input behavior separately when available.

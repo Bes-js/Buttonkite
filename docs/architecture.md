@@ -6,7 +6,7 @@
 
 | Dizin | Sorumluluk |
 | --- | --- |
-| `skills/buttonkite/` | Ortak giriş dosyası, on altı teknik referans, kontrast aracı ve Codex skill arayüzü bilgileri |
+| `skills/buttonkite/` | Ortak giriş dosyası, on yedi teknik referans, kontrast aracı ve Codex skill arayüzü bilgileri |
 | `.blocks/` | Tasarım, geliştirme, iyileştirme, inceleme ve performans iş akışlarının kaynak tanımları |
 | `agents/` | Claude Code ve Cursor için UI/UX, state ve performans inceleyicileri |
 | `.codex/agents/` | Ortak agent profillerinden üretilen Codex TOML dosyaları |
@@ -14,7 +14,7 @@
 | `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/` | Platforma özel plugin manifestleri |
 | `.agents/plugins/` | Codex için yerel plugin kataloğu |
 | `engine/` | Komut ve profil üretimi, tutarlılık kontrolü ve deterministik paketleme |
-| `benchmarks/` | Streaming state sözleşme testi, arayüz denetimi ve tasarım senaryoları |
+| `benchmarks/` | Streaming state sözleşme testi, arayüz denetimi, React performans incelemesi ve tasarım senaryoları |
 | `deploy/`, `dist/` | Yerel paketleme girişi ve sürümlü portable, plugin, Codex profil çıktıları |
 | `.github/workflows/` | Yapı doğrulaması ve paket testleri için CI |
 

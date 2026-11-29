@@ -26,10 +26,11 @@ Deliver the real path through the product. For new visual work, use realistic co
 | Single-file output, static hosting, fonts, or responsive media | [Static delivery](references/static-delivery.md) |
 | Visual direction or design tokens | [Visual direction](references/visual-direction.md) · [UI and design systems](references/ui-and-design-systems.md) |
 | Component API or framework-specific behavior | [Component architecture](references/component-architecture.md) · [React and TypeScript](references/react-and-typescript.md) for matching stacks only |
+| React or Next.js loading, rendering, or input latency | [React performance](references/react-performance.md) |
 | State ownership, async races, offline, or transactional flows | [State and data](references/state-and-data.md) · [Product flows](references/product-flows.md) |
 | Motion or accessibility | [Motion](references/motion.md) · [Accessibility](references/accessibility.md) |
 | Audit, performance diagnosis, or verification | [Interface audit](references/interface-audit.md) · [Performance](references/performance.md) · [Verification](references/verification.md) |
 
 ## Verify the result
 
-Run the relevant checks at the requested entry point. If rendering is available, inspect the actual output at meaningful widths and exercise the changed interaction and failure paths. Recheck the fixes and report measured results, relevant assumptions, and checks the environment prevented.
+Run the relevant checks at the requested entry point. When rendering is available, inspect the output at meaningful widths and exercise the changed interaction and reachable interruptions. Recheck after fixes. Keep source inferences, simulated results, and browser measurements distinct.

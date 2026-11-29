@@ -24,6 +24,21 @@ Kontroller farklı konuşmaların taslaklarını, eski callback’leri, Stop son
 
 Buttonkite düşük kontrastı iki ayrı metin rolü için 2,539:1 ve 3,678:1 olarak ölçtü. Bu değerler paket içindeki kontrast aracıyla doğrulandı. Yanıt sırasının bozulmasını gecikmeler üzerinden tekrar edilebilir biçimde tarif etti ve hem sunucu yazma sırasını hem de ekrandaki bildirimi ele aldı. Bu senaryo kaynak kodu üzerinden incelendi.
 
+## Buttonkite 3.2.0 karşılaştırması
+
+İki yeni görev için önce ölçütler tanımlandı. Her koşul ayrı bir agent oturumunda aynı görev ve aynı dosyayla çalıştırıldı. Sadece seçilen skill değişti. Çıktılar kaynak konumu, etkisi, düzeltmesi ve doğrulama önerisi üzerinden puanlandı.
+
+| Senaryo | Buttonkite 3.1.0 | İlgili Vercel skill’i | Buttonkite 3.2.0 |
+| --- | --- | --- | --- |
+| Vardiya devri arayüz denetimi | 11/11 | Web Design Guidelines 11/11 | **11/11** |
+| Next.js dashboard performans incelemesi | 10/10 | React Best Practices 10/10 | **10/10** |
+
+Vardiya devri görevinde yerleşik `details`, etiketli arama, görünür odak ve kayıt bildirim alanı geçerli kontroller olarak bırakıldı. Buttonkite 3.2.0 saklama alanı engellendiğinde kurulumun durabileceğini, başarısız kayıtta taslağın kaybolduğunu, arama yanıtlarının sırasının bozulabileceğini ve silinen bir tetikleyiciye dönmeye çalışmak yerine odağın yaşayan bir kontrole taşınması gerektiğini belirtti. [Denetim görevi ve ölçütleri](../benchmarks/interface-audit/advanced-brief.md)
+
+React görevinde üç koşul da bağımsız isteklerin sırasını, Suspense sınırını, grafik paketini, istemciye gönderilen alanları, görüntüleyiciye özel cache’i, liste filtrelemesini, eskimiş arama yanıtlarını ve kararlı satır kimliğini kapsadı. 3.2.0 ayrıca yalnızca grafik için gereken saat dilimi verisini dashboard kabuğunun kritik yolundan çıkarmayı ve uzun senkron aramayı yeniden render maliyetinden ayrı ölçmeyi önerdi. [React görevi ve ölçütleri](../benchmarks/react-performance/brief.md)
+
+Puanlar senaryo başına tek kaynak incelemesinden geliyor. Fixture’daki süreler ve boyutlar görev girdileridir. Tarayıcı hızı ve gerçek klavye davranışı için çalışma zamanı ölçümü gerekir.
+
 ## Tasarım brief’leri
 
 `benchmarks/design/workspace-brief.md` 18 kayıtlı bir tamir atölyesinin masaüstü ve 320 px düzenini kapsar. Bobbin, Anthropic Frontend Design ve Buttonkite aynı brief’le denendi. Üçü de atölyenin fiziksel malzemelerinden görsel yön çıkardı ve dar ekran için ayrı akış tanımladı.

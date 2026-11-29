@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shift handoff</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.5 system-ui; background: #fff; color: #1f2530; }
+    body { margin: 0 auto; max-width: 45rem; padding: 1rem; }
+    h1 { margin-block-start: 0; }
+    label, input, textarea { display: block; }
+    input, textarea { inline-size: 100%; box-sizing: border-box; font: inherit; }
+    button { font: inherit; }
+    .inline-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+    :focus-visible { outline: 3px solid #124ab3; outline-offset: 3px; }
+    dialog { max-inline-size: min(28rem, calc(100% - 3rem)); }
+    dialog::backdrop { background: #101828a0; }
+    .attention { animation: slide 700ms ease-in-out infinite alternate; }
+    @keyframes slide { to { transform: translateX(1.25rem); } }
+    .key { white-space: nowrap; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Shift handoff</h1>
+    <p class="attention">Cross-check stalled requests before leaving.</p>
+    <label for="query">Find a work order</label>
+    <input id="query" type="search">
+    <p id="result" aria-live="off"></p>
+    <p class="key">Order ID: NORTH-TERMINAL-2026-06-27-PICKUP-89204-STAIR-ACCESS-MAINTENANCE</p>
+    <button type="button" id="remove">Remove work order</button>
+    <details>
+      <summary>About handoff notes</summary>
+      <p>The next shift reads saved notes here.</p>
+    </details>
+    <form id="handoff">
+      <label for="note">Handoff note</label>
+      <textarea id="note" name="note" required></textarea>
+      <div class="inline-actions">
+        <button id="save" type="submit">Save note</button>
+        <button id="clear">Clear note</button>
+      </div>
+      <p id="status" role="status"></p>
+    </form>
+    <dialog id="confirm">
+      <h2>Remove this work order?</h2>
+      <button type="button" id="keep">Keep work order</button>
+      <button type="button" id="remove-confirmed">Remove</button>
+    </dialog>
+  </main>
+  <script>
+    const query = document.querySelector('#query');
+    const result = document.querySelector('#result');
+    const remove = document.querySelector('#remove');
+    const dialog = document.querySelector('#confirm');
+    const form = document.querySelector('#handoff');
+    const note = document.querySelector('#note');
+    const save = document.querySelector('#save');
+    const status = document.querySelector('#status');
+    const storage = window.localStorage;
+
+    query.addEventListener('input', () => {
+      const term = query.value;
+      setTimeout(() => { result.textContent = 'Results for ' + term; }, term.length === 1 ? 800 : 100);
+    });
+    remove.addEventListener('click', () => dialog.setAttribute('open', ''));
+    document.querySelector('#keep').addEventListener('click', () => dialog.removeAttribute('open'));
+    document.querySelector('#remove-confirmed').addEventListener('click', () => {
+      remove.remove();
+      dialog.removeAttribute('open');
+    });
+    document.querySelector('#clear').addEventListener('click', () => { note.value = ''; });
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      save.setAttribute('aria-disabled', 'true');
+      const submitted = note.value;
+      note.value = '';
+      try {
+        await new Promise(resolve => setTimeout(resolve, 450));
+        storage.setItem('handoff', submitted);
+        status.textContent = 'Note saved.';
+      } catch {
+        status.textContent = 'Failed to save.';
+      } finally {
+        save.removeAttribute('aria-disabled');
+      }
+    });
+  </script>
+</body>
+</html>
