@@ -1,7 +1,7 @@
 {
   "name": "buttonkite-local",
   "description": "Buttonkite for local development and evaluation.",
-  "owner": { "name": "Luppux Studio" },
+  "owner": { "name": "Bes-js" },
   "plugins": [
     {
       "name": "buttonkite",

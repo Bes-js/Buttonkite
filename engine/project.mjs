@@ -19,14 +19,18 @@ function requireCondition(condition, message) {
 function frontmatter(file) {
   const match = read(file).match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]+)$/);
   requireCondition(match, `Missing frontmatter in ${file}`);
-  const entries = match[1].split(/\r?\n/).map((line) => line.match(/^(name|description): (.+)$/));
+  const [identity, metadataBlock, extraBlock] = match[1].split(/\r?\nmetadata:\r?\n/);
+  const entries = identity.split(/\r?\n/).map((line) => line.match(/^(name|description): (.+)$/));
   requireCondition(entries.length === 2 && entries.every(Boolean), `Expected name and description in ${file}`);
   const metadata = Object.fromEntries(entries.map((entry) => [entry[1], entry[2]]));
   requireCondition(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(metadata.name) && metadata.name.length <= 64, `Invalid name in ${file}`);
   requireCondition(metadata.description?.trim() && metadata.description.length <= 1024, `Invalid description in ${file}`);
   requireCondition(!/:\s|\s#/.test(metadata.description), `Use a plain YAML description in ${file}`);
   requireCondition(match[2].trim(), `Empty instructions in ${file}`);
-  return { ...metadata, body: match[2].trim() };
+  const attribution = metadataBlock?.match(/^  author: ([^\r\n]+)\r?\n  author-url: (https:\/\/\S+)$/);
+  requireCondition(extraBlock === undefined && (metadataBlock === undefined || attribution), `Invalid author metadata in ${file}`);
+  const author = attribution ? { name: attribution[1], url: attribution[2] } : undefined;
+  return { ...metadata, author, body: match[2].trim() };
 }
 
 function title(id) {
@@ -78,8 +82,9 @@ export function generate() {
 }
 
 export function check() {
-  const { name, body } = frontmatter(`${skill}/SKILL.md`);
+  const { name, body, author } = frontmatter(`${skill}/SKILL.md`);
   requireCondition(name === packageInfo.name, 'Skill and package identities differ');
+  requireCondition(author && author.name === packageInfo.author.name && author.url === packageInfo.author.url, 'Skill and package authors differ');
   requireCondition(body.split('\n').length < 500, 'Keep core guidance under 500 lines');
   const references = [...new Set(body.match(/references\/[a-z-]+\.md/g))].sort();
   const actual = readdirSync(join(root, skill, 'references')).filter((file) => file.endsWith('.md')).sort();
@@ -88,6 +93,8 @@ export function check() {
   for (const file of pluginManifests) {
     const manifest = readJson(file);
     requireCondition(manifest.name === name && manifest.version === packageInfo.version && manifest.description?.trim(), `Invalid name, version, or description in ${file}`);
+    const expectsAuthorUrl = file !== '.cursor-plugin/plugin.json';
+    requireCondition(manifest.author?.name === author.name && (!expectsAuthorUrl || manifest.author.url === author.url), `Invalid author in ${file}`);
     for (const field of ['skills', 'agents', 'commands']) {
       const path = manifest[field];
       if (path === undefined) continue;
@@ -98,12 +105,14 @@ export function check() {
   for (const [file, contents] of generatedFiles()) {
     requireCondition(existsSync(join(root, file)) && read(file) === contents, `${file} is missing or stale. Run npm run generate.`);
   }
-  const claudeEntry = readJson('.claude-plugin/marketplace.json').plugins[0];
+  const claudeMarketplace = readJson('.claude-plugin/marketplace.json');
+  const claudeEntry = claudeMarketplace.plugins[0];
   const codexEntry = readJson('.agents/plugins/marketplace.json').plugins[0];
   requireCondition(claudeEntry.name === name && claudeEntry.source === './', 'Invalid Claude marketplace entry');
+  requireCondition(claudeMarketplace.owner?.name === author.name, 'Invalid Claude marketplace owner');
   requireCondition(codexEntry.name === name && codexEntry.source.source === 'local' && codexEntry.source.path === './', 'Invalid Codex marketplace entry');
   requireCondition(read(`${skill}/agents/openai.yaml`).includes(`$${name}`), 'Codex skill picker must name the skill');
-  return { name, version: packageInfo.version, references: references.length, workflows: Object.keys(workflows).length };
+  return { name, version: packageInfo.version, author, references: references.length, workflows: Object.keys(workflows).length };
 }
 
 function inventory(directory, current = directory) {
@@ -117,7 +126,7 @@ function inventory(directory, current = directory) {
 }
 
 export function buildRelease(destination = join(root, 'dist')) {
-  const { name, version } = check();
+  const { name, version, author } = check();
   const output = resolve(destination);
   mkdirSync(output, { recursive: true });
   const stage = mkdtempSync(join(output, '.build-'));
@@ -133,7 +142,7 @@ export function buildRelease(destination = join(root, 'dist')) {
     const files = inventory(stage);
     const digest = createHash('sha256').update(JSON.stringify(files)).digest('hex');
     const bundle = join(output, `${name}-${version}-${digest.slice(0, 12)}`);
-    writeFileSync(join(stage, 'release.json'), `${JSON.stringify({ name, version, digest, files }, null, 2)}\n`);
+    writeFileSync(join(stage, 'release.json'), `${JSON.stringify({ name, version, author, digest, files }, null, 2)}\n`);
     try {
       renameSync(stage, bundle);
     } catch (error) {

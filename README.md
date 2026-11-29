@@ -2,6 +2,12 @@
 
 Buttonkite is an Agent Skills package for designing, implementing, refining, reviewing, and profiling web frontends. It brings together product-specific visual direction, component and state architecture, interaction and accessibility checks, and browser performance. The agent reads the guidance relevant to the task.
 
+Maintained by [Bes-js](https://github.com/Bes-js).
+
+## Work with the web platform or an existing stack
+
+Use Buttonkite for standalone HTML and CSS, vanilla JavaScript, or a project with an existing framework. Tell it how the result should run, such as opening a single HTML file, serving static files over HTTP, or using the project's build. It picks the matching web platform or framework references. Try `$buttonkite Build a responsive single-file HTML and CSS landing page with no runtime dependencies.`
+
 ## Use the portable skill
 
 Copy `skills/buttonkite/` from the source or `portable/buttonkite/` from a built release into the project’s skill directory. Keep the folder intact. The written workflows work in the agent on their own. The optional color contrast tool uses Node.js.

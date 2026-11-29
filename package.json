@@ -1,9 +1,10 @@
 {
   "name": "buttonkite",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "private": true,
   "type": "module",
   "description": "Design, build, review, and profile production frontend interfaces.",
+  "author": { "name": "Bes-js", "url": "https://github.com/Bes-js" },
   "engines": { "node": ">=20" },
   "scripts": {
     "generate": "node engine/cli.mjs generate",

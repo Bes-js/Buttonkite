@@ -1,10 +1,12 @@
 # Mimari ve geliştirme
 
-`skills/buttonkite/` portable skill’in tek kaynak dizinidir. `SKILL.md` görevin kapsamını belirler. Referanslar konuya göre okunur. Eklenti, build ve benchmark dosyaları bu çalışma akışının dışında kalır.
+`skills/buttonkite/` portable skill’in tek kaynak dizinidir. `SKILL.md` görevin kapsamını ve ilgili referansları gösterir. Ajan, işi etkileyen rehberlere ve başlıklarına gider. CSS taşması için CSS rehberinin yerleşim bölümü yeterli olabilir. Tek dosyalık bir sayfa için semantik HTML, CSS ve statik teslim rehberleri öne çıkar. JavaScript rehberi davranış eklendiğinde, React rehberi ilgili stack kullanıldığında açılır.
+
+3.1.0’da referans sayısı 12’den 16’ya çıkarken ana dosya 4.750 bayttan 3.222 bayta indi. Ölçüm Git’teki önceki dosya ile yeni `SKILL.md`’nin UTF-8 boyutunu karşılaştırıyor. Ajanın okuduğu toplam bağlam görevin açtığı bölümlere bağlı.
 
 | Dizin | Sorumluluk |
 | --- | --- |
-| `skills/buttonkite/` | Ortak giriş dosyası, on iki teknik referans, kontrast aracı ve Codex skill arayüzü bilgileri |
+| `skills/buttonkite/` | Ortak giriş dosyası, on altı teknik referans, kontrast aracı ve Codex skill arayüzü bilgileri |
 | `.blocks/` | Tasarım, geliştirme, iyileştirme, inceleme ve performans iş akışlarının kaynak tanımları |
 | `agents/` | Claude Code ve Cursor için UI/UX, state ve performans inceleyicileri |
 | `.codex/agents/` | Ortak agent profillerinden üretilen Codex TOML dosyaları |

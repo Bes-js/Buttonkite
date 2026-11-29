@@ -16,7 +16,7 @@ Start with [Visual direction](visual-direction.md) and [UI and design systems](u
 
 Implement or refactor a frontend feature through its actual entry point.
 
-1. Trace the real entry point and current conventions. Identify the smallest complete user journey affected by the request.
+1. Trace the real entry point and current conventions. Preserve the requested stack and delivery mode, including native HTML, CSS, and JavaScript when specified. Identify the smallest complete journey affected by the request.
 2. Choose component boundaries and owners for user input, persisted data, and pending operations. Implement the journey and handle its relevant interruptions and failures.
 3. Run repository checks and exercise the implementation in the browser when available. Fix observed defects before handoff.
 

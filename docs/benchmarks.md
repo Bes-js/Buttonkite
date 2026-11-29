@@ -32,4 +32,8 @@ Buttonkite düşük kontrastı iki ayrı metin rolü için 2,539:1 ve 3,678:1 ol
 
 `benchmarks/design/brief.md` mobil sinema rezervasyonu senaryosunu ve değerlendirme ölçütlerini içerir. İlk denemede iki sürüm de mekâna özgü bir görsel yön ve tükenen seans için toparlanma akışı üretti. 2.0.0 çıktısı sunucu onaylı rezervasyon süresini ve sonucu belirsiz ödeme denemesini daha açık ele aldı. Önceki çıktı gece yarısı tarih sınırı ve yüksek zoom için daha ayrıntılıydı.
 
+## Tek dosyalık HTML/CSS
+
+`benchmarks/design/plain-web-brief.md` 3.1.0 için tek dosyalık çevrimdışı sayfa görevini içerir. Bir agent oturumunda oluşturulan örnekte üç oturum doğrudan HTML’de bulunuyordu. Kaynak kontrolünde harici kaynak yolu bulunmadı. Yerel bağlantı, etiketli radyo seçimleri ve yerleşik `details` bölümü doğrulandı. JavaScript, simüle edilmiş DOM üzerinde Tümü → Cuma → Cumartesi → Tümü akışında gösterilen kartları ve durum metnini doğru güncelledi. Bu koşuda tarayıcı render’ı ve gerçek klavye etkileşimi ölçülmedi.
+
 Karşılaştırma koşul başına tek bir oturuma dayanıyor. Tasarım çıktıları tasarım tarifleriydi. Görsel sonuç, token kullanımı ve tarayıcı performansı için ayrı ölçümler gerekir. Yeni bir karşılaştırmada aynı model, görev ve başlangıç koşullarını kullan. Çalışma süresi ve token maliyeti isteniyorsa onları görev doğruluğundan ayrı kaydet. [OpenAI skill değerlendirme yöntemi](https://developers.openai.com/blog/eval-skills)
