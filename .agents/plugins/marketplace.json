@@ -1,0 +1,12 @@
+{
+  "name": "frontend-engineering-local",
+  "interface": { "displayName": "Frontend Engineering Local" },
+  "plugins": [
+    {
+      "name": "frontend-engineering",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

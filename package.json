@@ -1,0 +1,16 @@
+{
+  "name": "frontend-engineering",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Design, build, review, and profile production frontend interfaces.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "generate": "node engine/cli.mjs generate",
+    "check": "node engine/cli.mjs check",
+    "plan": "node engine/cli.mjs plan",
+    "test": "node --test tests/engine.test.mjs",
+    "benchmark": "node benchmarks/chat-session/contract.mjs",
+    "build": "node deploy/build.mjs"
+  }
+}
