@@ -39,6 +39,16 @@ React görevinde üç koşul da bağımsız isteklerin sırasını, Suspense sı
 
 Puanlar senaryo başına tek kaynak incelemesinden geliyor. Fixture’daki süreler ve boyutlar görev girdileridir. Tarayıcı hızı ve gerçek klavye davranışı için çalışma zamanı ölçümü gerekir.
 
+## Buttonkite 3.3.0 bağlam ve regresyon kontrolü
+
+GPT-6 Luna `medium` ile yapılan 3.2.0 CLI koşusunda Buttonkite, arayüz denetiminde 7/11 ve React incelemesinde 9/10 aldı. Aynı koşuda Vercel araçları sırasıyla 6/11 ve 6/10 aldı. Buttonkite denetim ve HTML üretiminde sekizer ek rehber açtı. Bu iki görevde CLI girdi token sayaçları ilgili rakibin %55 ve %101,5 üzerindeydi. React incelemesinde %31,9 altındaydı. Bu sayaçlar önbellekten gelen girdileri de içerir.
+
+3.3.0 görev başına bir başlangıç rehberi seçiyor. Arayüz denetiminde form düğmesi türü, bekleyen kayıt sırasında yeniden gönderim, modal sonrasındaki odak ve otomatik hareket için ayrı kanıt aranıyor. React incelemesinde uzun senkron arama saptandığında girişten ayrılacak ilk adım somut olarak seçiliyor. Tek dosyalık HTML rehberi filtrelenen kartlarda CSS gizleme kuralını, görünür sonuç sayısını ve kısa durum bildirimini kapsıyor.
+
+Bağımsız 3.3.0 kontrolünde denetim 11/11, React incelemesi 10/10 aldı. Her biri bir ek rehber açtı. Bu sonuçlar farklı yürütme koşullarından gelir. Token ve süre karşılaştırması için aynı Codex CLI model ayarlarıyla yeni bir koşu gerekir.
+
+Yeni HTML çıktısında filtrelenen satırların `display: grid` tanımını geçersiz kılan `.session[hidden]` kuralı kaynakta doğrulandı. Önceki Luna koşusunun iki HTML çıktısında da bu kural eksikti. Yeni örnek tek dosyaydı, durum bölgesi filtre sonucunu bildiriyordu ve simüle edilmiş DOM’da Tümü → Cuma → Cumartesi → Tümü sayıları 3 → 1 → 2 → 3 çıktı. Bu kontrol kaynak ve JavaScript düzeyindedir. Tarayıcıda hesaplanan stil ve gerçek klavye etkileşimi henüz ölçülmedi.
+
 ## Tasarım brief’leri
 
 `benchmarks/design/workspace-brief.md` 18 kayıtlı bir tamir atölyesinin masaüstü ve 320 px düzenini kapsar. Bobbin, Anthropic Frontend Design ve Buttonkite aynı brief’le denendi. Üçü de atölyenin fiziksel malzemelerinden görsel yön çıkardı ve dar ekran için ayrı akış tanımladı.

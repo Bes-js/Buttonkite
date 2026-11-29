@@ -8,29 +8,33 @@ metadata:
 
 # Buttonkite
 
-## Start with the actual task
+## Choose one starting reference
 
-Identify the user journey, entry point, constraints, and existing conventions. Follow the requested stack and launch method. Use native elements for interactions they already handle. Add vanilla JavaScript only when the permitted stack includes it and the behavior needs it. In an existing framework, keep its boundaries and patterns.
+Read the task and affected files first. For a clearly scoped task, choose the closest row below and read only that reference, starting with the relevant heading. Finish that pass before opening more guidance. Open another reference only to resolve a specific decision the first one leaves open. Broad tasks can use the [workflows](references/workflows.md) reference to plan their phases.
 
-Use the relevant [workflow](references/workflows.md) section for design, build, refine, review, or performance. Route by what the task changes. Start with the most relevant reference and headings. Add another only when an unresolved decision spans its topic. For a CSS-only repair, start in the CSS reference and the affected styles. For a standalone page, start with HTML and the appropriate CSS sections. Load JavaScript, React, or delivery guidance when those concerns enter the task.
-
-Deliver the real path through the product. For new visual work, use realistic content and make the first action clear at wide and narrow widths. Preserve contracts, keyboard behavior, focus, and drafts when reachable failures interrupt the flow. Give mutable state an owner and reuse existing primitives before introducing abstractions.
+Preserve the requested stack, entry point, existing contracts, and keyboard flow. Use native controls where they fit. Complete the actual user path, including reachable failures. Keep reports proportional to the task and cite evidence for each finding.
 
 ## References
 
-| When the task involves | Read |
+| Task | First read |
 | --- | --- |
-| Standalone pages, markup structure, navigation, forms | [Semantic HTML](references/semantic-html.md) |
-| CSS layout, responsive reflow, cascade, or styling bugs | [CSS layout and styling](references/css-layout-and-styling.md) |
-| Native interactions, DOM updates, async browser JavaScript | [Vanilla JavaScript](references/vanilla-javascript.md) |
-| Single-file output, static hosting, fonts, or responsive media | [Static delivery](references/static-delivery.md) |
-| Visual direction or design tokens | [Visual direction](references/visual-direction.md) · [UI and design systems](references/ui-and-design-systems.md) |
-| Component API or framework-specific behavior | [Component architecture](references/component-architecture.md) · [React and TypeScript](references/react-and-typescript.md) for matching stacks only |
-| React or Next.js loading, rendering, or input latency | [React performance](references/react-performance.md) |
-| State ownership, async races, offline, or transactional flows | [State and data](references/state-and-data.md) · [Product flows](references/product-flows.md) |
-| Motion or accessibility | [Motion](references/motion.md) · [Accessibility](references/accessibility.md) |
-| Audit, performance diagnosis, or verification | [Interface audit](references/interface-audit.md) · [Performance](references/performance.md) · [Verification](references/verification.md) |
+| Plain HTML/CSS page with optional JS, offline handoff, or static hosting | [Static delivery](references/static-delivery.md), starting with Single-file page for standalone work |
+| Audit an interface or inspect reported issues | [Interface audit](references/interface-audit.md), starting with Source review |
+| React/Next.js load or input performance | [React performance](references/react-performance.md) |
+| Focused CSS or responsive fix | [CSS layout](references/css-layout-and-styling.md) |
+| Document structure, native forms, or navigation | [Semantic HTML](references/semantic-html.md) |
+| DOM events, fetch, or vanilla JS behavior | [Vanilla JavaScript](references/vanilla-javascript.md) |
+| Visual design or refinement | [Visual direction](references/visual-direction.md) |
+| Tokens, themes, or visual-system consistency | [UI and design systems](references/ui-and-design-systems.md) |
+| Component APIs | [Component architecture](references/component-architecture.md) |
+| React implementation or typing | [React and TypeScript](references/react-and-typescript.md) |
+| State ownership, requests, or synchronization | [State and data](references/state-and-data.md) |
+| Streaming, offline, or transactions | [Product flows](references/product-flows.md) |
+| Motion | [Motion](references/motion.md) |
+| Accessibility implementation | [Accessibility](references/accessibility.md) |
+| Browser performance beyond React | [Performance](references/performance.md) |
+| Explicit test planning or blocked verification | [Verification](references/verification.md) |
 
 ## Verify the result
 
-Run the relevant checks at the requested entry point. When rendering is available, inspect the output at meaningful widths and exercise the changed interaction and reachable interruptions. Recheck after fixes. Keep source inferences, simulated results, and browser measurements distinct.
+Run the relevant checks at the requested entry point. When rendering is available, exercise the changed flow at meaningful sizes and verify the result the user sees, such as the count of visible rows after filtering. Distinguish source, simulation, and browser evidence.

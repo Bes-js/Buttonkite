@@ -58,7 +58,7 @@ function generatedFiles() {
   for (const mode of Object.keys(workflows)) {
     const { description, steps, references } = workflowPlan(mode);
     const links = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' }).format(references);
-    sections.push(`## ${title(mode)}\n\n${description}\n\n${steps}\n\nStart with ${links}.`);
+    sections.push(`## ${title(mode)}\n\n${description}\n\n${steps}\n\nUse the task-specific reference from SKILL.md. Default to ${links} when it fits the task.`);
     const name = `frontend-${mode}`;
     files.set(`commands/${name}.md`, `---\nname: ${name}\ndescription: ${description}\n---\n\nUse the [buttonkite skill](../${skill}/SKILL.md) bundled with this plugin. Apply the ${mode} workflow to the request accompanying this command.\n\n${steps}\n`);
   }

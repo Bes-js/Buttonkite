@@ -1,5 +1,18 @@
 # Interface audit
 
+## Source review
+
+Read the affected markup, styles, and handlers as one flow. For each relevant path below, establish its effect and location before ranking findings. Group related issues in the response while retaining each distinct cause and fix.
+
+| Path | Check before closing the review |
+| --- | --- |
+| Forms and mutations | Classify every button inside the form by its actual type. Trace Enter, Clear, pending submission, re-entry, error, and stored result. `aria-disabled` describes state. Prove that every submission entry is gated separately from the busy visual. Inspect draft clearing and storage acquisition as well as writes. |
+| Dialogs and removal | Check native modality, labeling, useful initial focus, and return focus. Trace Cancel and Confirm separately. If confirmation removes the trigger, require an explicit surviving focus target. |
+| Search and filtering | Trace rapid changes, clear, status announcements, and whether the results hide visually as well as semantically. Check whether `display` rules undo `hidden`. |
+| Layout and motion | Inspect real long content and narrow reflow. For indefinite automatic movement, inspect the normal-motion experience for a stop or static alternative and test the reduced-motion path. |
+
+Before reporting, reread the exact source at each cited line. Credit sound native controls and existing attributes. State the proposed reproduction separately from any check actually run.
+
 ## Follow the task, then inspect the implementation
 
 Start at the entry point and follow one representative task to an acknowledged outcome. Include an interruption that the task can reach, such as failed submission, a reload, a disconnected client, or an out-of-order response. Inspect the route using the available browser or code. Mark browser observations and source-derived conditions with the evidence used.

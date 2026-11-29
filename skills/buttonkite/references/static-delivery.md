@@ -2,6 +2,21 @@
 
 Use this when a page must open directly from disk, be deployed as static files, or render without a client framework. Establish the launch and hosting contract before choosing file boundaries or resource hints.
 
+## Single-file page
+
+Use this section for a bounded standalone build. Work from the requested content, select a brief-specific visual direction, and implement the first view, primary action, and narrow layout in the same file. Give the page a title, language, visible heading, and meaningful landmarks. Use anchors for navigation, buttons for actions, and native `details` for disclosures. Include a visible focus indication and let long content wrap. Match text and controls to readable colors on their actual backgrounds.
+
+For an offline handoff, put the style and any necessary classic script in the HTML. Use local font stacks and embedded essential assets. Keep content present without JavaScript and reveal enhancement controls only after binding their handlers. See Choose the delivery contract if the brief requires other files or a hosted route.
+
+For a local filter, keep matching items readable, update the selected control, and announce a concise count through a persistent `role="status"` element. Ensure the filtered elements have a matching hide rule even when their base layout sets `display: grid` or `flex`. For example, use these rules for rows controlled by `row.hidden`.
+
+```css
+.session { display: grid; }
+.session[hidden] { display: none; }
+```
+
+Check the **rendered** number of matching items for each selection, including reset to All. A DOM simulation that only checks `.hidden` cannot detect a CSS display override. When no browser is available, explicitly inspect the component CSS for an effective hide rule, test the state logic separately, and report what each check establishes. Confirm the list is readable and scripted controls stay hidden before initialization. [HTML hidden attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/hidden)
+
 ## Choose the delivery contract
 
 | Requested output | Practical shape | Verify |

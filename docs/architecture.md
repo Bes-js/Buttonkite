@@ -1,6 +1,6 @@
 # Mimari ve geliştirme
 
-`skills/buttonkite/` portable skill’in tek kaynak dizinidir. `SKILL.md` görevin kapsamını ve ilgili referansları gösterir. Ajan, işi etkileyen rehberlere ve başlıklarına gider. CSS taşması için CSS rehberinin yerleşim bölümü yeterli olabilir. Tek dosyalık bir sayfa için semantik HTML, CSS ve statik teslim rehberleri öne çıkar. JavaScript rehberi davranış eklendiğinde, React rehberi ilgili stack kullanıldığında açılır.
+`skills/buttonkite/` portable skill’in tek kaynak dizinidir. `SKILL.md` görev başına ilk okunacak rehberi gösterir. CSS taşmasında CSS yerleşimi, tek HTML dosyasında statik teslimin ilgili bölümü, denetimde arayüz denetimi ve React performansında React performans rehberi ilk başvurudur. Ek bir rehber, mevcut kaynak belirli bir kararı karşılamadığında açılır. İş akışlarının tamamı kapsamlı işler için `workflows.md` içinde bulunur.
 
 3.1.0’da referans sayısı 12’den 16’ya çıkarken ana dosya 4.750 bayttan 3.222 bayta indi. Ölçüm Git’teki önceki dosya ile yeni `SKILL.md`’nin UTF-8 boyutunu karşılaştırıyor. Ajanın okuduğu toplam bağlam görevin açtığı bölümlere bağlı.
 

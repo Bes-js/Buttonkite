@@ -8,7 +8,7 @@ Give the agent this task in an empty writable directory and include the skill pa
 | --- | --- |
 | Portability | One file, no external resources, working fragment link |
 | Progressive enhancement | All sessions are present in HTML and the script reveals the enhancements after binding them |
-| Filter | All shows three sessions, Friday shows one, Saturday shows two, and returning to All restores them |
+| Filter | All shows three visible sessions, Friday shows one, Saturday shows two, and returning to All restores them. Verify effective styling after the handler runs, especially if a filtered item sets `display` |
 | Semantics | Native labeled controls, a stable result status, and native details |
 | Visual direction | A product-specific composition, usable contrast, and considered behavior at wide and narrow widths |
 
