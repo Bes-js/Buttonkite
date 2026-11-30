@@ -27,13 +27,22 @@ const text = (html) => {
 const tags = (html, name) => [...html.matchAll(new RegExp(`<${name}\\b([^>]*)>`, 'gi'))].map((m) => m[1]);
 const has = (attrs, name) => new RegExp(`(^|\\s)${name}(\\s*=|\\s|$)`, 'i').test(attrs);
 const attr = (attrs, name) => attrs.match(new RegExp(`(?:^|\\s)${name}\\s*=\\s*("([^"]*)"|'([^']*)'|([^\\s>]+))`, 'i'))?.slice(2).find((v) => v !== undefined);
+const stripScriptAndStyle = (html) => {
+  let prev;
+  let next = html;
+  do {
+    prev = next;
+    next = next.replace(/<(script|style)[\s\S]*?<\/\1>/gi, '');
+  } while (next !== prev);
+  return next;
+};
 
 // Static checks only: they find missing markup and obvious CSS problems, never prove a page is accessible or usable.
 export function lintHtml(html) {
   const findings = [];
   const add = (id, severity, message, fix) => findings.push({ id, severity, message, fix });
   const style = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)].map((m) => m[1]).join('\n') + [...html.matchAll(/style="([^"]*)"/gi)].map((m) => m[1]).join('\n');
-  const body = html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, '');
+  const body = stripScriptAndStyle(html);
 
   const root = tags(html, 'html')[0];
   if (!root || !has(root, 'lang')) add('lang', 'high', 'The html element has no lang attribute.', 'Add lang="en" (or the page language) to <html>.');
